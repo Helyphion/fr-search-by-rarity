@@ -4,5 +4,13 @@ temp.py
 input.txt
 output.txt
 
+# "list all by breed" reformatting script outputs
+primary-ids.txt
+primary-names.txt
+secondary-ids.txt
+secondary-names.txt
+tertiary-ids.txt
+tertiary-names.txt
+
 # VSCode config info
 *.code-workspace

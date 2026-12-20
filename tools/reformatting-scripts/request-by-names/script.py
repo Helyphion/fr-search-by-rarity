@@ -5,7 +5,7 @@ import json
 
 
 # this uses the same JSON file as the website, at fr-search-by-rarity/website/data/ ; that path can be changed below if needed
-DATA_PATH = "../../website/data/"
+DATA_PATH = "../../../website/data/"
 
 
 BREED = "modern" # edit here; ex. "modern", "aether"
