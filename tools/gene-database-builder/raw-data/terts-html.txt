@@ -1,0 +1,2120 @@
+
+<select name="tertgene-17" data-breeds="17" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="156">
+Angler (Gaoler)
+</option>
+<option  value="36">
+Blossom (Gaoler)
+</option>
+<option  value="55">
+Braids (Gaoler)
+</option>
+<option  value="386">
+Branches (Gaoler)
+</option>
+<option  value="75">
+Capsule (Gaoler)
+</option>
+<option  value="166">
+Carnivore (Gaoler)
+</option>
+<option  value="387">
+Circuit (Gaoler)
+</option>
+<option  value="157">
+Contour (Gaoler)
+</option>
+<option  value="265">
+Crystalline (Gaoler)
+</option>
+<option  value="622">
+Eclipse (Gaoler)
+</option>
+<option  value="3">
+Fans (Gaoler)
+</option>
+<option  value="303">
+Firebreather (Gaoler)
+</option>
+<option  value="417">
+Gecko (Gaoler)
+</option>
+<option  value="25">
+Ghost (Gaoler)
+</option>
+<option  value="101">
+Glimmer (Gaoler)
+</option>
+<option  value="27">
+Gnarlhorns (Gaoler)
+</option>
+<option  value="592">
+Magpie (Gaoler)
+</option>
+<option  value="37">
+Opal (Gaoler)
+</option>
+<option  value="491">
+Ornaments (Gaoler)
+</option>
+<option  value="77">
+Pinions (Gaoler)
+</option>
+<option  value="30">
+Ringlets (Gaoler)
+</option>
+<option  value="212">
+Riot (Gaoler)
+</option>
+<option  value="32">
+Runes (Gaoler)
+</option>
+<option  value="33">
+Scorpion (Gaoler)
+</option>
+<option  value="26">
+Shardflank (Gaoler)
+</option>
+<option  value="28">
+Smoke (Gaoler)
+</option>
+<option  value="388">
+Soap (Gaoler)
+</option>
+<option  value="99">
+Sparkle (Gaoler)
+</option>
+<option  value="407">
+Spores (Gaoler)
+</option>
+<option  value="71">
+Stained (Gaoler)
+</option>
+<option  value="343">
+Starfall (Gaoler)
+</option>
+<option  value="346">
+Thorns (Gaoler)
+</option>
+<option  value="195">
+Thundercrack (Gaoler)
+</option>
+<option  value="29">
+Thylacine (Gaoler)
+</option>
+<option  value="542">
+Trickmurk (Gaoler)
+</option>
+<option  value="31">
+Underbelly (Gaoler)
+</option>
+<option  value="2">
+Veined (Gaoler)
+</option>
+<option  value="35">
+Weathered (Gaoler)
+</option>
+<option  value="389">
+Whiskers (Gaoler)
+</option>
+<option  value="34">
+Wintercoat (Gaoler)
+</option>
+</select>
+<select name="tertgene-18" data-breeds="18" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="401">
+Blossom (Banescale)
+</option>
+<option  value="310">
+Brightshine (Banescale)
+</option>
+<option  value="74">
+Capsule (Banescale)
+</option>
+<option  value="164">
+Carnivore (Banescale)
+</option>
+<option  value="46">
+Contour (Banescale)
+</option>
+<option  value="50">
+Crackle (Banescale)
+</option>
+<option  value="619">
+Eclipse (Banescale)
+</option>
+<option  value="41">
+Fans (Banescale)
+</option>
+<option  value="43">
+Filigree (Banescale)
+</option>
+<option  value="304">
+Firebreather (Banescale)
+</option>
+<option  value="196">
+Flameforger (Banescale)
+</option>
+<option  value="415">
+Gecko (Banescale)
+</option>
+<option  value="47">
+Ghost (Banescale)
+</option>
+<option  value="76">
+Gliders (Banescale)
+</option>
+<option  value="95">
+Glimmer (Banescale)
+</option>
+<option  value="44">
+Lace (Banescale)
+</option>
+<option  value="588">
+Magpie (Banescale)
+</option>
+<option  value="273">
+Mistral (Banescale)
+</option>
+<option  value="158">
+Monarch (Banescale)
+</option>
+<option  value="490">
+Ornaments (Banescale)
+</option>
+<option  value="106">
+Peacock (Banescale)
+</option>
+<option  value="51">
+Plumage (Banescale)
+</option>
+<option  value="49">
+Porcupine (Banescale)
+</option>
+<option  value="40">
+Ringlets (Banescale)
+</option>
+<option  value="45">
+Skeletal (Banescale)
+</option>
+<option  value="159">
+Soap (Banescale)
+</option>
+<option  value="98">
+Sparkle (Banescale)
+</option>
+<option  value="160">
+Spines (Banescale)
+</option>
+<option  value="406">
+Spores (Banescale)
+</option>
+<option  value="42">
+Squiggle (Banescale)
+</option>
+<option  value="69">
+Stained (Banescale)
+</option>
+<option  value="344">
+Thorns (Banescale)
+</option>
+<option  value="476">
+Thundercrack (Banescale)
+</option>
+<option  value="426">
+Trickmurk (Banescale)
+</option>
+<option  value="39">
+Trimmings (Banescale)
+</option>
+<option  value="52">
+Underbelly (Banescale)
+</option>
+<option  value="313">
+Warrior (Banescale)
+</option>
+<option  value="48">
+Wraith (Banescale)
+</option>
+</select>
+<select name="tertgene-19" data-breeds="19" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="78">
+Angler (Veilspun)
+</option>
+<option  value="65">
+Beetle (Veilspun)
+</option>
+<option  value="396">
+Blossom (Veilspun)
+</option>
+<option  value="63">
+Branches (Veilspun)
+</option>
+<option  value="169">
+Brightshine (Veilspun)
+</option>
+<option  value="56">
+Capsule (Veilspun)
+</option>
+<option  value="167">
+Carnivore (Veilspun)
+</option>
+<option  value="392">
+Contour (Veilspun)
+</option>
+<option  value="58">
+Crackle (Veilspun)
+</option>
+<option  value="66">
+Diaphanous (Veilspun)
+</option>
+<option  value="423">
+Eclipse (Veilspun)
+</option>
+<option  value="133">
+Filigree (Veilspun)
+</option>
+<option  value="302">
+Firebreather (Veilspun)
+</option>
+<option  value="61">
+Firefly (Veilspun)
+</option>
+<option  value="64">
+Flecks (Veilspun)
+</option>
+<option  value="420">
+Gecko (Veilspun)
+</option>
+<option  value="131">
+Ghost (Veilspun)
+</option>
+<option  value="102">
+Glimmer (Veilspun)
+</option>
+<option  value="108">
+Koi (Veilspun)
+</option>
+<option  value="596">
+Magpie (Veilspun)
+</option>
+<option  value="393">
+Medusa (Veilspun)
+</option>
+<option  value="544">
+Mistral (Veilspun)
+</option>
+<option  value="67">
+Mop (Veilspun)
+</option>
+<option  value="59">
+Okapi (Veilspun)
+</option>
+<option  value="62">
+Opal (Veilspun)
+</option>
+<option  value="488">
+Ornaments (Veilspun)
+</option>
+<option  value="60">
+Peacock (Veilspun)
+</option>
+<option  value="348">
+Riot (Veilspun)
+</option>
+<option  value="57">
+Runes (Veilspun)
+</option>
+<option  value="394">
+Smirch (Veilspun)
+</option>
+<option  value="395">
+Soap (Veilspun)
+</option>
+<option  value="100">
+Sparkle (Veilspun)
+</option>
+<option  value="409">
+Spores (Veilspun)
+</option>
+<option  value="72">
+Stained (Veilspun)
+</option>
+<option  value="486">
+Starfall (Veilspun)
+</option>
+<option  value="68">
+Thorns (Veilspun)
+</option>
+<option  value="312">
+Thundercrack (Veilspun)
+</option>
+<option  value="270">
+Trickmurk (Veilspun)
+</option>
+<option  value="70">
+Underbelly (Veilspun)
+</option>
+<option  value="134">
+Veined (Veilspun)
+</option>
+<option  value="315">
+Warrior (Veilspun)
+</option>
+</select>
+<select name="tertgene-20" data-breeds="20" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="198">
+Augment (Aberration)
+</option>
+<option  value="399">
+Blossom (Aberration)
+</option>
+<option  value="199">
+Braids (Aberration)
+</option>
+<option  value="612">
+Brightshine (Aberration)
+</option>
+<option  value="83">
+Capsule (Aberration)
+</option>
+<option  value="162">
+Carnivore (Aberration)
+</option>
+<option  value="200">
+Contour (Aberration)
+</option>
+<option  value="621">
+Eclipse (Aberration)
+</option>
+<option  value="84">
+Fangs (Aberration)
+</option>
+<option  value="201">
+Fans (Aberration)
+</option>
+<option  value="202">
+Firebreather (Aberration)
+</option>
+<option  value="85">
+Firefly (Aberration)
+</option>
+<option  value="197">
+Flameforger (Aberration)
+</option>
+<option  value="104">
+Flecks (Aberration)
+</option>
+<option  value="86">
+Frills (Aberration)
+</option>
+<option  value="412">
+Gecko (Aberration)
+</option>
+<option  value="88">
+Ghost (Aberration)
+</option>
+<option  value="94">
+Glimmer (Aberration)
+</option>
+<option  value="89">
+Glowtail (Aberration)
+</option>
+<option  value="87">
+Jewels (Aberration)
+</option>
+<option  value="203">
+Koi (Aberration)
+</option>
+<option  value="80">
+Kumo (Aberration)
+</option>
+<option  value="585">
+Magpie (Aberration)
+</option>
+<option  value="430">
+Medusa (Aberration)
+</option>
+<option  value="81">
+Mucous (Aberration)
+</option>
+<option  value="493">
+Ornaments (Aberration)
+</option>
+<option  value="90">
+Peacock (Aberration)
+</option>
+<option  value="79">
+Polkadot (Aberration)
+</option>
+<option  value="82">
+Polypore (Aberration)
+</option>
+<option  value="211">
+Riot (Aberration)
+</option>
+<option  value="390">
+Rockbreaker (Aberration)
+</option>
+<option  value="92">
+Scales (Aberration)
+</option>
+<option  value="204">
+Skeletal (Aberration)
+</option>
+<option  value="205">
+Smirch (Aberration)
+</option>
+<option  value="96">
+Sparkle (Aberration)
+</option>
+<option  value="206">
+Spines (Aberration)
+</option>
+<option  value="404">
+Spores (Aberration)
+</option>
+<option  value="207">
+Stained (Aberration)
+</option>
+<option  value="485">
+Starfall (Aberration)
+</option>
+<option  value="208">
+Thorns (Aberration)
+</option>
+<option  value="311">
+Thundercrack (Aberration)
+</option>
+<option  value="93">
+Thylacine (Aberration)
+</option>
+<option  value="132">
+Underbelly (Aberration)
+</option>
+<option  value="91">
+Veined (Aberration)
+</option>
+<option  value="641">
+Warrior (Aberration)
+</option>
+</select>
+<select name="tertgene-21" data-breeds="21" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="246">
+Angler (Undertide)
+</option>
+<option  value="267">
+Blossom (Undertide)
+</option>
+<option  value="248">
+Branches (Undertide)
+</option>
+<option  value="170">
+Brightshine (Undertide)
+</option>
+<option  value="111">
+Capsule (Undertide)
+</option>
+<option  value="165">
+Carnivore (Undertide)
+</option>
+<option  value="117">
+Circuit (Undertide)
+</option>
+<option  value="249">
+Contour (Undertide)
+</option>
+<option  value="115">
+Crackle (Undertide)
+</option>
+<option  value="250">
+Crest (Undertide)
+</option>
+<option  value="422">
+Eclipse (Undertide)
+</option>
+<option  value="251">
+Fans (Undertide)
+</option>
+<option  value="118">
+Featherbeard (Undertide)
+</option>
+<option  value="116">
+Filigree (Undertide)
+</option>
+<option  value="252">
+Firebreather (Undertide)
+</option>
+<option  value="253">
+Firefly (Undertide)
+</option>
+<option  value="112">
+Flecks (Undertide)
+</option>
+<option  value="419">
+Gecko (Undertide)
+</option>
+<option  value="123">
+Gembond (Undertide)
+</option>
+<option  value="121">
+Ghost (Undertide)
+</option>
+<option  value="464">
+Greenskeeper (Undertide)
+</option>
+<option  value="269">
+Jellyfish (Undertide)
+</option>
+<option  value="268">
+Keel (Undertide)
+</option>
+<option  value="254">
+Koi (Undertide)
+</option>
+<option  value="595">
+Magpie (Undertide)
+</option>
+<option  value="255">
+Medusa (Undertide)
+</option>
+<option  value="272">
+Mistral (Undertide)
+</option>
+<option  value="126">
+Nudibranch (Undertide)
+</option>
+<option  value="129">
+Okapi (Undertide)
+</option>
+<option  value="247">
+Opal (Undertide)
+</option>
+<option  value="489">
+Ornaments (Undertide)
+</option>
+<option  value="128">
+Plating (Undertide)
+</option>
+<option  value="256">
+Porcupine (Undertide)
+</option>
+<option  value="127">
+Pufferfish (Undertide)
+</option>
+<option  value="119">
+Remora (Undertide)
+</option>
+<option  value="120">
+Ringlets (Undertide)
+</option>
+<option  value="676">
+Riot (Undertide)
+</option>
+<option  value="114">
+Runes (Undertide)
+</option>
+<option  value="130">
+Sailfin (Undertide)
+</option>
+<option  value="257">
+Scales (Undertide)
+</option>
+<option  value="258">
+Shark (Undertide)
+</option>
+<option  value="259">
+Smirch (Undertide)
+</option>
+<option  value="260">
+Smoke (Undertide)
+</option>
+<option  value="124">
+Soap (Undertide)
+</option>
+<option  value="122">
+Sparkle (Undertide)
+</option>
+<option  value="261">
+Spines (Undertide)
+</option>
+<option  value="481">
+Spores (Undertide)
+</option>
+<option  value="110">
+Stained (Undertide)
+</option>
+<option  value="262">
+Stinger (Undertide)
+</option>
+<option  value="125">
+Tentacles (Undertide)
+</option>
+<option  value="263">
+Thorns (Undertide)
+</option>
+<option  value="264">
+Topcoat (Undertide)
+</option>
+<option  value="427">
+Trickmurk (Undertide)
+</option>
+<option  value="109">
+Underbelly (Undertide)
+</option>
+<option  value="113">
+Veined (Undertide)
+</option>
+<option  value="301">
+Wavecrest (Undertide)
+</option>
+</select>
+<select name="tertgene-22" data-breeds="22" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="316">
+Angler (Aether)
+</option>
+<option  value="336">
+Blossom (Aether)
+</option>
+<option  value="317">
+Braids (Aether)
+</option>
+<option  value="318">
+Branches (Aether)
+</option>
+<option  value="319">
+Capsule (Aether)
+</option>
+<option  value="163">
+Carnivore (Aether)
+</option>
+<option  value="135">
+Circuit (Aether)
+</option>
+<option  value="136">
+Contour (Aether)
+</option>
+<option  value="320">
+Crackle (Aether)
+</option>
+<option  value="424">
+Crystalline (Aether)
+</option>
+<option  value="321">
+Diaphanous (Aether)
+</option>
+<option  value="620">
+Eclipse (Aether)
+</option>
+<option  value="322">
+Fans (Aether)
+</option>
+<option  value="306">
+Firebreather (Aether)
+</option>
+<option  value="328">
+Firefly (Aether)
+</option>
+<option  value="337">
+Fishbone (Aether)
+</option>
+<option  value="340">
+Flameforger (Aether)
+</option>
+<option  value="323">
+Flecks (Aether)
+</option>
+<option  value="141">
+Flutter (Aether)
+</option>
+<option  value="413">
+Gecko (Aether)
+</option>
+<option  value="137">
+Gembond (Aether)
+</option>
+<option  value="324">
+Ghost (Aether)
+</option>
+<option  value="138">
+Glowtail (Aether)
+</option>
+<option  value="139">
+Keel (Aether)
+</option>
+<option  value="325">
+Koi (Aether)
+</option>
+<option  value="142">
+Lace (Aether)
+</option>
+<option  value="586">
+Magpie (Aether)
+</option>
+<option  value="143">
+Mandibles (Aether)
+</option>
+<option  value="326">
+Medusa (Aether)
+</option>
+<option  value="428">
+Mistral (Aether)
+</option>
+<option  value="140">
+Monarch (Aether)
+</option>
+<option  value="327">
+Nudibranch (Aether)
+</option>
+<option  value="329">
+Ornaments (Aether)
+</option>
+<option  value="146">
+Points (Aether)
+</option>
+<option  value="330">
+Porcupine (Aether)
+</option>
+<option  value="331">
+Sailfin (Aether)
+</option>
+<option  value="147">
+Scales (Aether)
+</option>
+<option  value="150">
+Smirch (Aether)
+</option>
+<option  value="151">
+Smoke (Aether)
+</option>
+<option  value="338">
+Soap (Aether)
+</option>
+<option  value="149">
+Space (Aether)
+</option>
+<option  value="152">
+Sparkle (Aether)
+</option>
+<option  value="153">
+Spines (Aether)
+</option>
+<option  value="332">
+Spores (Aether)
+</option>
+<option  value="145">
+Stained (Aether)
+</option>
+<option  value="209">
+Starfall (Aether)
+</option>
+<option  value="148">
+Stinger (Aether)
+</option>
+<option  value="339">
+Tentacles (Aether)
+</option>
+<option  value="333">
+Thorns (Aether)
+</option>
+<option  value="334">
+Thylacine (Aether)
+</option>
+<option  value="271">
+Trickmurk (Aether)
+</option>
+<option  value="144">
+Underbelly (Aether)
+</option>
+<option  value="335">
+Veined (Aether)
+</option>
+<option  value="583">
+Wavecrest (Aether)
+</option>
+<option  value="154">
+Whiskers (Aether)
+</option>
+<option  value="155">
+Wish (Aether)
+</option>
+</select>
+<select name="tertgene-23" data-breeds="23" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="173">
+Augment (Sandsurge)
+</option>
+<option  value="470">
+Batty (Sandsurge)
+</option>
+<option  value="174">
+Beard (Sandsurge)
+</option>
+<option  value="398">
+Blossom (Sandsurge)
+</option>
+<option  value="189">
+Branches (Sandsurge)
+</option>
+<option  value="410">
+Capsule (Sandsurge)
+</option>
+<option  value="403">
+Carnivore (Sandsurge)
+</option>
+<option  value="183">
+Chitin (Sandsurge)
+</option>
+<option  value="184">
+Crest (Sandsurge)
+</option>
+<option  value="177">
+Darts (Sandsurge)
+</option>
+<option  value="472">
+Eclipse (Sandsurge)
+</option>
+<option  value="305">
+Firebreather (Sandsurge)
+</option>
+<option  value="473">
+Firefly (Sandsurge)
+</option>
+<option  value="185">
+Fishbone (Sandsurge)
+</option>
+<option  value="341">
+Flameforger (Sandsurge)
+</option>
+<option  value="474">
+Flecks (Sandsurge)
+</option>
+<option  value="418">
+Gecko (Sandsurge)
+</option>
+<option  value="176">
+Gembond (Sandsurge)
+</option>
+<option  value="467">
+Gnarlhorns (Sandsurge)
+</option>
+<option  value="186">
+Keel (Sandsurge)
+</option>
+<option  value="175">
+Kumo (Sandsurge)
+</option>
+<option  value="187">
+Lace (Sandsurge)
+</option>
+<option  value="593">
+Magpie (Sandsurge)
+</option>
+<option  value="471">
+Mandibles (Sandsurge)
+</option>
+<option  value="182">
+Okapi (Sandsurge)
+</option>
+<option  value="191">
+Peacock (Sandsurge)
+</option>
+<option  value="475">
+Polkadot (Sandsurge)
+</option>
+<option  value="497">
+Riot (Sandsurge)
+</option>
+<option  value="245">
+Rockbreaker (Sandsurge)
+</option>
+<option  value="178">
+Runes (Sandsurge)
+</option>
+<option  value="190">
+Shark (Sandsurge)
+</option>
+<option  value="192">
+Smirch (Sandsurge)
+</option>
+<option  value="469">
+Smoke (Sandsurge)
+</option>
+<option  value="180">
+Soap (Sandsurge)
+</option>
+<option  value="193">
+Sparkle (Sandsurge)
+</option>
+<option  value="188">
+Spectre (Sandsurge)
+</option>
+<option  value="181">
+Spines (Sandsurge)
+</option>
+<option  value="408">
+Spores (Sandsurge)
+</option>
+<option  value="172">
+Stained (Sandsurge)
+</option>
+<option  value="210">
+Starfall (Sandsurge)
+</option>
+<option  value="347">
+Thorns (Sandsurge)
+</option>
+<option  value="194">
+Thundercrack (Sandsurge)
+</option>
+<option  value="179">
+Thylacine (Sandsurge)
+</option>
+<option  value="171">
+Underbelly (Sandsurge)
+</option>
+<option  value="314">
+Warrior (Sandsurge)
+</option>
+<option  value="468">
+Whiskers (Sandsurge)
+</option>
+</select>
+<select name="tertgene-24" data-breeds="24" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="535">
+Angler (Auraboa)
+</option>
+<option  value="214">
+Batty (Auraboa)
+</option>
+<option  value="400">
+Blossom (Auraboa)
+</option>
+<option  value="217">
+Branches (Auraboa)
+</option>
+<option  value="229">
+Capsule (Auraboa)
+</option>
+<option  value="402">
+Chitin (Auraboa)
+</option>
+<option  value="230">
+Contour (Auraboa)
+</option>
+<option  value="231">
+Crackle (Auraboa)
+</option>
+<option  value="215">
+Crest (Auraboa)
+</option>
+<option  value="266">
+Crystalline (Auraboa)
+</option>
+<option  value="536">
+Eclipse (Auraboa)
+</option>
+<option  value="233">
+Firebreather (Auraboa)
+</option>
+<option  value="232">
+Firefly (Auraboa)
+</option>
+<option  value="216">
+Fishbone (Auraboa)
+</option>
+<option  value="414">
+Gecko (Auraboa)
+</option>
+<option  value="308">
+Greenskeeper (Auraboa)
+</option>
+<option  value="234">
+Keel (Auraboa)
+</option>
+<option  value="235">
+Koi (Auraboa)
+</option>
+<option  value="587">
+Magpie (Auraboa)
+</option>
+<option  value="218">
+Medusa (Auraboa)
+</option>
+<option  value="236">
+Opal (Auraboa)
+</option>
+<option  value="495">
+Ornaments (Auraboa)
+</option>
+<option  value="219">
+Paradise (Auraboa)
+</option>
+<option  value="237">
+Peacock (Auraboa)
+</option>
+<option  value="220">
+Plumage (Auraboa)
+</option>
+<option  value="238">
+Polkadot (Auraboa)
+</option>
+<option  value="221">
+Porcupine (Auraboa)
+</option>
+<option  value="244">
+Rockbreaker (Auraboa)
+</option>
+<option  value="222">
+Sailfin (Auraboa)
+</option>
+<option  value="239">
+Scales (Auraboa)
+</option>
+<option  value="223">
+Skuttle (Auraboa)
+</option>
+<option  value="240">
+Smoke (Auraboa)
+</option>
+<option  value="241">
+Spines (Auraboa)
+</option>
+<option  value="405">
+Spores (Auraboa)
+</option>
+<option  value="242">
+Stained (Auraboa)
+</option>
+<option  value="342">
+Starfall (Auraboa)
+</option>
+<option  value="224">
+Stinger (Auraboa)
+</option>
+<option  value="225">
+Terracotta (Auraboa)
+</option>
+<option  value="226">
+Thorns (Auraboa)
+</option>
+<option  value="623">
+Thundercrack (Auraboa)
+</option>
+<option  value="243">
+Topcoat (Auraboa)
+</option>
+<option  value="228">
+Underbelly (Auraboa)
+</option>
+<option  value="478">
+Warrior (Auraboa)
+</option>
+<option  value="431">
+Wavecrest (Auraboa)
+</option>
+<option  value="537">
+Whiskers (Auraboa)
+</option>
+<option  value="227">
+Willow (Auraboa)
+</option>
+</select>
+<select name="tertgene-25" data-breeds="25" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="615">
+Agate (Dusthide)
+</option>
+<option  value="286">
+Angler (Dusthide)
+</option>
+<option  value="276">
+Antlers (Dusthide)
+</option>
+<option  value="598">
+Armor (Dusthide)
+</option>
+<option  value="280">
+Augment (Dusthide)
+</option>
+<option  value="289">
+Batty (Dusthide)
+</option>
+<option  value="599">
+Beetle (Dusthide)
+</option>
+<option  value="281">
+Blossom (Dusthide)
+</option>
+<option  value="309">
+Brightshine (Dusthide)
+</option>
+<option  value="600">
+Capsule (Dusthide)
+</option>
+<option  value="282">
+Carnivore (Dusthide)
+</option>
+<option  value="601">
+Chitin (Dusthide)
+</option>
+<option  value="602">
+Coral (Dusthide)
+</option>
+<option  value="288">
+Dewlap (Dusthide)
+</option>
+<option  value="603">
+Eclipse (Dusthide)
+</option>
+<option  value="277">
+Fishbone (Dusthide)
+</option>
+<option  value="483">
+Flameforger (Dusthide)
+</option>
+<option  value="616">
+Flutter (Dusthide)
+</option>
+<option  value="416">
+Gecko (Dusthide)
+</option>
+<option  value="287">
+Gembond (Dusthide)
+</option>
+<option  value="278">
+Ghost (Dusthide)
+</option>
+<option  value="279">
+Glowtail (Dusthide)
+</option>
+<option  value="307">
+Greenskeeper (Dusthide)
+</option>
+<option  value="604">
+Koi (Dusthide)
+</option>
+<option  value="605">
+Lace (Dusthide)
+</option>
+<option  value="590">
+Magpie (Dusthide)
+</option>
+<option  value="283">
+Mandibles (Dusthide)
+</option>
+<option  value="284">
+Okapi (Dusthide)
+</option>
+<option  value="285">
+Opal (Dusthide)
+</option>
+<option  value="492">
+Ornaments (Dusthide)
+</option>
+<option  value="290">
+Pachy (Dusthide)
+</option>
+<option  value="614">
+Paradise (Dusthide)
+</option>
+<option  value="293">
+Polkadot (Dusthide)
+</option>
+<option  value="294">
+Ringlets (Dusthide)
+</option>
+<option  value="349">
+Riot (Dusthide)
+</option>
+<option  value="533">
+Rockbreaker (Dusthide)
+</option>
+<option  value="606">
+Skuttle (Dusthide)
+</option>
+<option  value="297">
+Smoke (Dusthide)
+</option>
+<option  value="292">
+Sparkle (Dusthide)
+</option>
+<option  value="607">
+Spectre (Dusthide)
+</option>
+<option  value="298">
+Spines (Dusthide)
+</option>
+<option  value="295">
+Spores (Dusthide)
+</option>
+<option  value="274">
+Stained (Dusthide)
+</option>
+<option  value="608">
+Tentacles (Dusthide)
+</option>
+<option  value="345">
+Thorns (Dusthide)
+</option>
+<option  value="609">
+Thylacine (Dusthide)
+</option>
+<option  value="299">
+Topcoat (Dusthide)
+</option>
+<option  value="275">
+Underbelly (Dusthide)
+</option>
+<option  value="296">
+Veil (Dusthide)
+</option>
+<option  value="480">
+Warrior (Dusthide)
+</option>
+<option  value="300">
+Wavecrest (Dusthide)
+</option>
+<option  value="617">
+Weathered (Dusthide)
+</option>
+<option  value="291">
+Whiskers (Dusthide)
+</option>
+<option  value="618">
+Wool (Dusthide)
+</option>
+</select>
+<select name="tertgene-26" data-breeds="26" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="350">
+Augment (Everlux)
+</option>
+<option  value="351">
+Batty (Everlux)
+</option>
+<option  value="677">
+Beetle (Everlux)
+</option>
+<option  value="465">
+Brightshine (Everlux)
+</option>
+<option  value="352">
+Chitin (Everlux)
+</option>
+<option  value="680">
+Coral (Everlux)
+</option>
+<option  value="425">
+Crystalline (Everlux)
+</option>
+<option  value="353">
+Eclipse (Everlux)
+</option>
+<option  value="361">
+Eclosion (Everlux)
+</option>
+<option  value="354">
+Fishbone (Everlux)
+</option>
+<option  value="355">
+Flutter (Everlux)
+</option>
+<option  value="359">
+Gecko (Everlux)
+</option>
+<option  value="362">
+Gembond (Everlux)
+</option>
+<option  value="360">
+Gliders (Everlux)
+</option>
+<option  value="356">
+Glitch (Everlux)
+</option>
+<option  value="678">
+Gnarlhorns (Everlux)
+</option>
+<option  value="385">
+Harp (Everlux)
+</option>
+<option  value="363">
+Jellyfish (Everlux)
+</option>
+<option  value="364">
+Kumo (Everlux)
+</option>
+<option  value="591">
+Magpie (Everlux)
+</option>
+<option  value="365">
+Mandibles (Everlux)
+</option>
+<option  value="429">
+Mistral (Everlux)
+</option>
+<option  value="366">
+Nudibranch (Everlux)
+</option>
+<option  value="494">
+Ornaments (Everlux)
+</option>
+<option  value="367">
+Paradise (Everlux)
+</option>
+<option  value="368">
+Peacock (Everlux)
+</option>
+<option  value="369">
+Points (Everlux)
+</option>
+<option  value="370">
+Polkadot (Everlux)
+</option>
+<option  value="371">
+Rift (Everlux)
+</option>
+<option  value="496">
+Riot (Everlux)
+</option>
+<option  value="391">
+Rockbreaker (Everlux)
+</option>
+<option  value="372">
+Runes (Everlux)
+</option>
+<option  value="373">
+Scales (Everlux)
+</option>
+<option  value="374">
+Skuttle (Everlux)
+</option>
+<option  value="375">
+Smoke (Everlux)
+</option>
+<option  value="376">
+Space (Everlux)
+</option>
+<option  value="377">
+Sparkle (Everlux)
+</option>
+<option  value="378">
+Spines (Everlux)
+</option>
+<option  value="379">
+Spores (Everlux)
+</option>
+<option  value="357">
+Stained (Everlux)
+</option>
+<option  value="380">
+Sunsail (Everlux)
+</option>
+<option  value="381">
+Thorns (Everlux)
+</option>
+<option  value="358">
+Underbelly (Everlux)
+</option>
+<option  value="642">
+Warrior (Everlux)
+</option>
+<option  value="432">
+Wavecrest (Everlux)
+</option>
+<option  value="679">
+Weathered (Everlux)
+</option>
+<option  value="382">
+Whiskers (Everlux)
+</option>
+<option  value="383">
+Wish (Everlux)
+</option>
+<option  value="384">
+Wool (Everlux)
+</option>
+</select>
+<select name="tertgene-27" data-breeds="27" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="435">
+Blossom (Cirrus)
+</option>
+<option  value="436">
+Braids (Cirrus)
+</option>
+<option  value="466">
+Brightshine (Cirrus)
+</option>
+<option  value="437">
+Coral (Cirrus)
+</option>
+<option  value="438">
+Crackle (Cirrus)
+</option>
+<option  value="538">
+Crystalline (Cirrus)
+</option>
+<option  value="440">
+Deco (Cirrus)
+</option>
+<option  value="439">
+Eclipse (Cirrus)
+</option>
+<option  value="482">
+Flameforger (Cirrus)
+</option>
+<option  value="441">
+Flames (Cirrus)
+</option>
+<option  value="442">
+Ghost (Cirrus)
+</option>
+<option  value="443">
+Glitch (Cirrus)
+</option>
+<option  value="444">
+Gnarlhorns (Cirrus)
+</option>
+<option  value="463">
+Greenskeeper (Cirrus)
+</option>
+<option  value="445">
+Kumo (Cirrus)
+</option>
+<option  value="589">
+Magpie (Cirrus)
+</option>
+<option  value="446">
+Medusa (Cirrus)
+</option>
+<option  value="448">
+Mist (Cirrus)
+</option>
+<option  value="447">
+Okapi (Cirrus)
+</option>
+<option  value="487">
+Ornaments (Cirrus)
+</option>
+<option  value="449">
+Paradise (Cirrus)
+</option>
+<option  value="450">
+Peacock (Cirrus)
+</option>
+<option  value="451">
+Polypore (Cirrus)
+</option>
+<option  value="460">
+Quagga (Cirrus)
+</option>
+<option  value="682">
+Rockbreaker (Cirrus)
+</option>
+<option  value="462">
+Runes (Cirrus)
+</option>
+<option  value="452">
+Sailfin (Cirrus)
+</option>
+<option  value="433">
+Scales (Cirrus)
+</option>
+<option  value="453">
+Skeletal (Cirrus)
+</option>
+<option  value="461">
+Sparkle (Cirrus)
+</option>
+<option  value="454">
+Spectre (Cirrus)
+</option>
+<option  value="459">
+Spores (Cirrus)
+</option>
+<option  value="674">
+Starfall (Cirrus)
+</option>
+<option  value="455">
+Thorns (Cirrus)
+</option>
+<option  value="477">
+Thundercrack (Cirrus)
+</option>
+<option  value="456">
+Topscale (Cirrus)
+</option>
+<option  value="434">
+Underbelly (Cirrus)
+</option>
+<option  value="479">
+Warrior (Cirrus)
+</option>
+<option  value="457">
+Willow (Cirrus)
+</option>
+<option  value="458">
+Wool (Cirrus)
+</option>
+</select>
+<select name="tertgene-28" data-breeds="28" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="547">
+Agate (Vigil)
+</option>
+<option  value="551">
+Barnacle (Vigil)
+</option>
+<option  value="567">
+Belfry (Vigil)
+</option>
+<option  value="548">
+Branches (Vigil)
+</option>
+<option  value="613">
+Brightshine (Vigil)
+</option>
+<option  value="553">
+Candlelight (Vigil)
+</option>
+<option  value="545">
+Capsule (Vigil)
+</option>
+<option  value="549">
+Carnivore (Vigil)
+</option>
+<option  value="552">
+Coral (Vigil)
+</option>
+<option  value="554">
+Crest (Vigil)
+</option>
+<option  value="555">
+Deco (Vigil)
+</option>
+<option  value="556">
+Dewlap (Vigil)
+</option>
+<option  value="557">
+Eclipse (Vigil)
+</option>
+<option  value="568">
+Fangs (Vigil)
+</option>
+<option  value="559">
+Firebreather (Vigil)
+</option>
+<option  value="672">
+Flameforger (Vigil)
+</option>
+<option  value="560">
+Gecko (Vigil)
+</option>
+<option  value="561">
+Ghost (Vigil)
+</option>
+<option  value="558">
+Glitch (Vigil)
+</option>
+<option  value="562">
+Gnarlhorns (Vigil)
+</option>
+<option  value="611">
+Greenskeeper (Vigil)
+</option>
+<option  value="563">
+Kumo (Vigil)
+</option>
+<option  value="597">
+Magpie (Vigil)
+</option>
+<option  value="564">
+Mandibles (Vigil)
+</option>
+<option  value="565">
+Medusa (Vigil)
+</option>
+<option  value="566">
+Overgrow (Vigil)
+</option>
+<option  value="569">
+Plating (Vigil)
+</option>
+<option  value="570">
+Plumage (Vigil)
+</option>
+<option  value="571">
+Polkadot (Vigil)
+</option>
+<option  value="572">
+Porcelain (Vigil)
+</option>
+<option  value="573">
+Quagga (Vigil)
+</option>
+<option  value="574">
+Rift (Vigil)
+</option>
+<option  value="550">
+Rooster (Vigil)
+</option>
+<option  value="580">
+Smirch (Vigil)
+</option>
+<option  value="575">
+Tentacles (Vigil)
+</option>
+<option  value="576">
+Thorns (Vigil)
+</option>
+<option  value="624">
+Thundercrack (Vigil)
+</option>
+<option  value="546">
+Underbelly (Vigil)
+</option>
+<option  value="579">
+Veined (Vigil)
+</option>
+<option  value="643">
+Warrior (Vigil)
+</option>
+<option  value="582">
+Wavecrest (Vigil)
+</option>
+<option  value="577">
+Webmane (Vigil)
+</option>
+<option  value="578">
+Willow (Vigil)
+</option>
+<option  value="581">
+Wish (Vigil)
+</option>
+</select>
+<select name="tertgene-29" data-breeds="29" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="498">
+Angler (Thorntail)
+</option>
+<option  value="499">
+Beetle (Thorntail)
+</option>
+<option  value="500">
+Blossom (Thorntail)
+</option>
+<option  value="501">
+Coral (Thorntail)
+</option>
+<option  value="502">
+Crackle (Thorntail)
+</option>
+<option  value="539">
+Crystalline (Thorntail)
+</option>
+<option  value="503">
+Dewlap (Thorntail)
+</option>
+<option  value="504">
+Diaphanous (Thorntail)
+</option>
+<option  value="505">
+Fishbone (Thorntail)
+</option>
+<option  value="506">
+Flames (Thorntail)
+</option>
+<option  value="507">
+Flutter (Thorntail)
+</option>
+<option  value="508">
+Gecko (Thorntail)
+</option>
+<option  value="509">
+Ghost (Thorntail)
+</option>
+<option  value="510">
+Glitch (Thorntail)
+</option>
+<option  value="610">
+Greenskeeper (Thorntail)
+</option>
+<option  value="511">
+Hornet (Thorntail)
+</option>
+<option  value="512">
+Kumo (Thorntail)
+</option>
+<option  value="594">
+Magpie (Thorntail)
+</option>
+<option  value="513">
+Mandibles (Thorntail)
+</option>
+<option  value="514">
+Medusa (Thorntail)
+</option>
+<option  value="543">
+Mistral (Thorntail)
+</option>
+<option  value="515">
+Monarch (Thorntail)
+</option>
+<option  value="516">
+Moss (Thorntail)
+</option>
+<option  value="517">
+Paradise (Thorntail)
+</option>
+<option  value="518">
+Peacock (Thorntail)
+</option>
+<option  value="519">
+Polkadot (Thorntail)
+</option>
+<option  value="534">
+Rockbreaker (Thorntail)
+</option>
+<option  value="520">
+Runes (Thorntail)
+</option>
+<option  value="521">
+Sailfin (Thorntail)
+</option>
+<option  value="522">
+Skeletal (Thorntail)
+</option>
+<option  value="523">
+Space (Thorntail)
+</option>
+<option  value="524">
+Spectre (Thorntail)
+</option>
+<option  value="525">
+Spines (Thorntail)
+</option>
+<option  value="526">
+Stained (Thorntail)
+</option>
+<option  value="540">
+Sweet (Thorntail)
+</option>
+<option  value="527">
+Tentacles (Thorntail)
+</option>
+<option  value="541">
+Trickmurk (Thorntail)
+</option>
+<option  value="528">
+Tusked (Thorntail)
+</option>
+<option  value="529">
+Underbelly (Thorntail)
+</option>
+<option  value="530">
+Wish (Thorntail)
+</option>
+<option  value="531">
+Wool (Thorntail)
+</option>
+<option  value="532">
+Yarn (Thorntail)
+</option>
+</select>
+<select name="tertgene-30" data-breeds="30" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="638">
+Angler (Chorus)
+</option>
+<option  value="662">
+Augment (Chorus)
+</option>
+<option  value="625">
+Bark (Chorus)
+</option>
+<option  value="639">
+Barnacle (Chorus)
+</option>
+<option  value="640">
+Batty (Chorus)
+</option>
+<option  value="627">
+Belfry (Chorus)
+</option>
+<option  value="632">
+Blossom (Chorus)
+</option>
+<option  value="628">
+Candlelight (Chorus)
+</option>
+<option  value="633">
+Carnivore (Chorus)
+</option>
+<option  value="661">
+Chimera (Chorus)
+</option>
+<option  value="629">
+Chitin (Chorus)
+</option>
+<option  value="635">
+Contour (Chorus)
+</option>
+<option  value="636">
+Darts (Chorus)
+</option>
+<option  value="637">
+Diaphanous (Chorus)
+</option>
+<option  value="645">
+Eclosion (Chorus)
+</option>
+<option  value="646">
+Featherbeard (Chorus)
+</option>
+<option  value="663">
+Firebreather (Chorus)
+</option>
+<option  value="666">
+Fishbone (Chorus)
+</option>
+<option  value="671">
+Flameforger (Chorus)
+</option>
+<option  value="664">
+Flecks (Chorus)
+</option>
+<option  value="654">
+Flutter (Chorus)
+</option>
+<option  value="665">
+Ghost (Chorus)
+</option>
+<option  value="655">
+Glitch (Chorus)
+</option>
+<option  value="670">
+Hoard (Chorus)
+</option>
+<option  value="656">
+Jellyfish (Chorus)
+</option>
+<option  value="657">
+Jewels (Chorus)
+</option>
+<option  value="631">
+Kelpie (Chorus)
+</option>
+<option  value="668">
+Kumo (Chorus)
+</option>
+<option  value="630">
+Maw (Chorus)
+</option>
+<option  value="658">
+Mist (Chorus)
+</option>
+<option  value="659">
+Mop (Chorus)
+</option>
+<option  value="667">
+Opal (Chorus)
+</option>
+<option  value="660">
+Plumage (Chorus)
+</option>
+<option  value="634">
+Quartz (Chorus)
+</option>
+<option  value="675">
+Riot (Chorus)
+</option>
+<option  value="681">
+Rockbreaker (Chorus)
+</option>
+<option  value="650">
+Soap (Chorus)
+</option>
+<option  value="653">
+Spectre (Chorus)
+</option>
+<option  value="651">
+Spines (Chorus)
+</option>
+<option  value="652">
+Stained (Chorus)
+</option>
+<option  value="673">
+Starfall (Chorus)
+</option>
+<option  value="669">
+Thylacine (Chorus)
+</option>
+<option  value="649">
+Tusked (Chorus)
+</option>
+<option  value="644">
+Underbelly (Chorus)
+</option>
+<option  value="626">
+Vitrail (Chorus)
+</option>
+<option  value="647">
+Willow (Chorus)
+</option>
+<option  value="648">
+Wool (Chorus)
+</option>
+</select>
+
+<select name="tertgene" data-breeds="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16">
+<option  value="0">
+Basic
+</option>
+<option  value="18">
+Capsule
+</option>
+<option  value="1">
+Circuit
+</option>
+<option  value="13">
+Contour
+</option>
+<option  value="6">
+Crackle
+</option>
+<option  value="484">
+Darts
+</option>
+<option  value="421">
+Eclipse
+</option>
+<option  value="21">
+Filigree
+</option>
+<option  value="161">
+Firebreather
+</option>
+<option  value="22">
+Firefly
+</option>
+<option  value="103">
+Flecks
+</option>
+<option  value="411">
+Gecko
+</option>
+<option  value="4">
+Gembond
+</option>
+<option  value="20">
+Ghost
+</option>
+<option  value="10">
+Glimmer
+</option>
+<option  value="54">
+Glowtail
+</option>
+<option  value="53">
+Keel
+</option>
+<option  value="73">
+Koi
+</option>
+<option  value="16">
+Lace
+</option>
+<option  value="584">
+Magpie
+</option>
+<option  value="9">
+Okapi
+</option>
+<option  value="17">
+Opal
+</option>
+<option  value="24">
+Peacock
+</option>
+<option  value="107">
+Points
+</option>
+<option  value="168">
+Polkadot
+</option>
+<option  value="23">
+Ringlets
+</option>
+<option  value="14">
+Runes
+</option>
+<option  value="15">
+Scales
+</option>
+<option  value="19">
+Smirch
+</option>
+<option  value="7">
+Smoke
+</option>
+<option  value="105">
+Soap
+</option>
+<option  value="97">
+Sparkle
+</option>
+<option  value="8">
+Spines
+</option>
+<option  value="12">
+Stained
+</option>
+<option  value="11">
+Thylacine
+</option>
+<option  value="5">
+Underbelly
+</option>
+<option  value="38">
+Veined
+</option>
+<option  value="213">
+Wish
+</option>
+</select>

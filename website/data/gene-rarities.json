@@ -9,7 +9,6 @@
             "thorntail": 458
         },
         "caterpillar": {
-            "modern": 609,
             "gaoler": 391,
             "banescale": 388,
             "veilspun": 385,
@@ -21,10 +20,10 @@
             "dusthide": 389,
             "everlux": 347,
             "vigil": 514,
-            "chorus": 570
+            "chorus": 570,
+            "modern": 609
         },
         "checkers": {
-            "modern": 412,
             "gaoler": 378,
             "banescale": 454,
             "veilspun": 456,
@@ -35,10 +34,10 @@
             "auraboa": 455,
             "dusthide": 293,
             "vigil": 515,
-            "chorus": 571
+            "chorus": 571,
+            "modern": 412
         },
         "clown": {
-            "modern": 3,
             "gaoler": 77,
             "banescale": 75,
             "veilspun": 76,
@@ -46,10 +45,10 @@
             "undertide": 265,
             "aether": 169,
             "sandsurge": 196,
-            "vigil": 513
+            "vigil": 513,
+            "modern": 3
         },
         "fade": {
-            "modern": 42,
             "gaoler": 86,
             "banescale": 85,
             "veilspun": 60,
@@ -62,10 +61,10 @@
             "everlux": 353,
             "cirrus": 422,
             "vigil": 529,
-            "thorntail": 469
+            "thorntail": 469,
+            "modern": 42
         },
         "falcon": {
-            "modern": 16,
             "gaoler": 30,
             "banescale": 80,
             "veilspun": 139,
@@ -75,10 +74,10 @@
             "sandsurge": 448,
             "auraboa": 243,
             "dusthide": 301,
-            "everlux": 618
+            "everlux": 618,
+            "modern": 16
         },
         "laced": {
-            "modern": 26,
             "gaoler": 73,
             "banescale": 48,
             "veilspun": 61,
@@ -86,15 +85,16 @@
             "auraboa": 249,
             "dusthide": 302,
             "everlux": 356,
-            "chorus": 597
+            "chorus": 597,
+            "modern": 26
         },
         "leopard": {
-            "modern": 40,
             "gaoler": 173,
             "banescale": 109,
             "veilspun": 142,
             "aberration": 225,
-            "vigil": 531
+            "vigil": 531,
+            "modern": 40
         },
         "marble": {
             "banescale": 47,
@@ -106,7 +106,6 @@
             "chorus": 593
         },
         "piebald": {
-            "modern": 9,
             "gaoler": 31,
             "undertide": 272,
             "aether": 159,
@@ -117,7 +116,8 @@
             "cirrus": 428,
             "vigil": 535,
             "thorntail": 477,
-            "chorus": 598
+            "chorus": 598,
+            "modern": 9
         },
         "rabicano": {
             "cirrus": 439
@@ -126,7 +126,6 @@
             "thorntail": 490
         },
         "savanna": {
-            "modern": 18,
             "gaoler": 176,
             "banescale": 50,
             "aberration": 103,
@@ -134,18 +133,19 @@
             "aether": 329,
             "sandsurge": 204,
             "dusthide": 314,
-            "cirrus": 415
+            "cirrus": 415,
+            "modern": 18
         },
         "shaggy": {
             "gaoler": 29
         },
         "speckle": {
-            "modern": 4,
             "banescale": 147,
             "veilspun": 144,
             "aberration": 98,
             "undertide": 132,
-            "dusthide": 294
+            "dusthide": 294,
+            "modern": 4
         },
         "spool": {
             "aether": 162,
@@ -153,17 +153,16 @@
             "chorus": 584
         },
         "swirl": {
-            "modern": 57,
             "gaoler": 179,
             "aberration": 104,
             "undertide": 134,
             "sandsurge": 209,
             "dusthide": 559,
             "vigil": 540,
-            "chorus": 603
+            "chorus": 603,
+            "modern": 57
         },
         "tapir": {
-            "modern": 21,
             "gaoler": 35,
             "banescale": 74,
             "veilspun": 62,
@@ -175,10 +174,10 @@
             "dusthide": 560,
             "vigil": 541,
             "thorntail": 485,
-            "chorus": 606
+            "chorus": 606,
+            "modern": 21
         },
         "tiger": {
-            "modern": 2,
             "gaoler": 36,
             "banescale": 46,
             "undertide": 275,
@@ -186,10 +185,10 @@
             "sandsurge": 211,
             "auraboa": 259,
             "everlux": 374,
-            "cirrus": 436
+            "cirrus": 436,
+            "modern": 2
         },
         "varnish": {
-            "modern": 450,
             "gaoler": 381,
             "banescale": 452,
             "veilspun": 453,
@@ -203,7 +202,8 @@
             "cirrus": 435,
             "vigil": 544,
             "thorntail": 487,
-            "chorus": 605
+            "chorus": 605,
+            "modern": 450
         },
         "wrought": {
             "veilspun": 384,
@@ -217,7 +217,6 @@
     },
     "uncommon": {
         "bar": {
-            "modern": 6,
             "gaoler": 34,
             "banescale": 181,
             "veilspun": 145,
@@ -230,13 +229,13 @@
             "everlux": 346,
             "cirrus": 417,
             "vigil": 512,
-            "thorntail": 460
+            "thorntail": 460,
+            "modern": 6
         },
         "begonia": {
             "chorus": 567
         },
         "boa": {
-            "modern": 232,
             "gaoler": 171,
             "banescale": 235,
             "veilspun": 236,
@@ -247,7 +246,8 @@
             "auraboa": 239,
             "everlux": 615,
             "thorntail": 462,
-            "chorus": 572
+            "chorus": 572,
+            "modern": 232
         },
         "bright": {
             "veilspun": 69
@@ -256,7 +256,6 @@
             "thorntail": 463
         },
         "cherub": {
-            "modern": 10,
             "banescale": 43,
             "veilspun": 339,
             "aberration": 221,
@@ -267,21 +266,21 @@
             "everlux": 348,
             "cirrus": 419,
             "thorntail": 465,
-            "chorus": 588
+            "chorus": 588,
+            "modern": 10
         },
         "chevron": {
             "banescale": 54
         },
         "chord": {
-            "modern": 337,
             "veilspun": 338,
             "dusthide": 549,
             "everlux": 349,
             "cirrus": 420,
-            "thorntail": 466
+            "thorntail": 466,
+            "modern": 337
         },
         "cinder": {
-            "modern": 213,
             "gaoler": 216,
             "banescale": 215,
             "veilspun": 219,
@@ -293,10 +292,10 @@
             "cirrus": 421,
             "vigil": 525,
             "thorntail": 467,
-            "chorus": 574
+            "chorus": 574,
+            "modern": 213
         },
         "criculaworm": {
-            "modern": 614,
             "undertide": 613,
             "aether": 610,
             "sandsurge": 612,
@@ -305,7 +304,8 @@
             "everlux": 351,
             "cirrus": 414,
             "vigil": 526,
-            "thorntail": 468
+            "thorntail": 468,
+            "modern": 614
         },
         "confetti": {
             "chorus": 568
@@ -314,7 +314,6 @@
             "cirrus": 418
         },
         "flaunt": {
-            "modern": 82,
             "gaoler": 111,
             "aberration": 112,
             "undertide": 267,
@@ -323,10 +322,10 @@
             "auraboa": 245,
             "everlux": 354,
             "cirrus": 423,
-            "chorus": 589
+            "chorus": 589,
+            "modern": 82
         },
         "giraffe": {
-            "modern": 12,
             "gaoler": 27,
             "banescale": 81,
             "veilspun": 83,
@@ -334,14 +333,14 @@
             "undertide": 123,
             "aether": 324,
             "auraboa": 246,
-            "dusthide": 297
+            "dusthide": 297,
+            "modern": 12
         },
         "ink": {
             "cirrus": 426,
             "thorntail": 471
         },
         "jaguar": {
-            "modern": 19,
             "gaoler": 33,
             "banescale": 44,
             "veilspun": 376,
@@ -353,10 +352,10 @@
             "dusthide": 550,
             "everlux": 510,
             "vigil": 530,
-            "thorntail": 472
+            "thorntail": 472,
+            "modern": 19
         },
         "jupiter": {
-            "modern": 14,
             "gaoler": 564,
             "banescale": 563,
             "veilspun": 64,
@@ -366,22 +365,22 @@
             "sandsurge": 197,
             "auraboa": 565,
             "dusthide": 300,
-            "everlux": 355
+            "everlux": 355,
+            "modern": 14
         },
         "lionfish": {
-            "modern": 25,
             "gaoler": 380,
             "aberration": 100,
             "undertide": 126,
             "aether": 158,
             "sandsurge": 199,
-            "everlux": 357
+            "everlux": 357,
+            "modern": 25
         },
         "mochlus": {
             "auraboa": 251
         },
         "mosaic": {
-            "modern": 58,
             "gaoler": 38,
             "banescale": 342,
             "veilspun": 344,
@@ -390,13 +389,13 @@
             "sandsurge": 200,
             "auraboa": 252,
             "dusthide": 343,
-            "chorus": 586
+            "chorus": 586,
+            "modern": 58
         },
         "patina": {
             "vigil": 534
         },
         "ragged": {
-            "modern": 505,
             "banescale": 56,
             "veilspun": 508,
             "sandsurge": 445,
@@ -405,7 +404,8 @@
             "everlux": 509,
             "cirrus": 431,
             "thorntail": 479,
-            "chorus": 580
+            "chorus": 580,
+            "modern": 505
         },
         "rattlesnake": {
             "sandsurge": 206,
@@ -416,7 +416,6 @@
             "chorus": 599
         },
         "ribbon": {
-            "modern": 84,
             "gaoler": 175,
             "banescale": 183,
             "aberration": 105,
@@ -424,10 +423,10 @@
             "aether": 327,
             "sandsurge": 447,
             "dusthide": 311,
-            "vigil": 536
+            "vigil": 536,
+            "modern": 84
         },
         "ripple": {
-            "modern": 5,
             "gaoler": 78,
             "banescale": 79,
             "aberration": 228,
@@ -438,13 +437,13 @@
             "everlux": 366,
             "cirrus": 432,
             "vigil": 537,
-            "thorntail": 481
+            "thorntail": 481,
+            "modern": 5
         },
         "shell": {
             "veilspun": 71
         },
         "sphinxmoth": {
-            "modern": 517,
             "gaoler": 523,
             "banescale": 521,
             "veilspun": 72,
@@ -455,7 +454,8 @@
             "auraboa": 520,
             "dusthide": 522,
             "everlux": 369,
-            "chorus": 602
+            "chorus": 602,
+            "modern": 517
         },
         "splatter": {
             "thorntail": 491
@@ -467,7 +467,6 @@
             "chorus": 575
         },
         "vipera": {
-            "modern": 8,
             "gaoler": 396,
             "banescale": 395,
             "veilspun": 63,
@@ -479,7 +478,8 @@
             "dusthide": 562,
             "cirrus": 434,
             "vigil": 542,
-            "thorntail": 488
+            "thorntail": 488,
+            "modern": 8
         },
         "wolf": {
             "undertide": 116
@@ -494,7 +494,6 @@
             "chorus": 577
         },
         "boulder": {
-            "modern": 110,
             "gaoler": 289,
             "banescale": 291,
             "veilspun": 290,
@@ -503,7 +502,8 @@
             "aether": 151,
             "sandsurge": 188,
             "auraboa": 240,
-            "chorus": 595
+            "chorus": 595,
+            "modern": 110
         },
         "candy": {
             "aether": 167
@@ -514,13 +514,13 @@
             "chorus": 587
         },
         "chrysocolla": {
-            "modern": 237,
             "undertide": 264,
             "aether": 320,
             "sandsurge": 195,
             "dusthide": 546,
             "everlux": 350,
-            "chorus": 573
+            "chorus": 573,
+            "modern": 237
         },
         "crosshatch": {
             "vigil": 527,
@@ -533,7 +533,6 @@
             "dusthide": 317
         },
         "fern": {
-            "modern": 136,
             "banescale": 137,
             "veilspun": 138,
             "aberration": 223,
@@ -542,30 +541,30 @@
             "sandsurge": 394,
             "auraboa": 244,
             "dusthide": 548,
-            "thorntail": 470
+            "thorntail": 470,
+            "modern": 136
         },
         "flourish": {
             "chorus": 607
         },
         "ground": {
-            "modern": 88,
             "veilspun": 382,
             "aberration": 97,
             "undertide": 268,
             "aether": 325,
             "sandsurge": 186,
             "dusthide": 299,
-            "chorus": 591
+            "chorus": 591,
+            "modern": 88
         },
         "love": {
-            "modern": 411,
-            "auraboa": 279
+            "auraboa": 279,
+            "modern": 411
         },
         "octopus": {
             "undertide": 133
         },
         "orb": {
-            "modern": 283,
             "gaoler": 286,
             "banescale": 287,
             "veilspun": 285,
@@ -577,7 +576,8 @@
             "dusthide": 303,
             "cirrus": 425,
             "thorntail": 474,
-            "chorus": 581
+            "chorus": 581,
+            "modern": 283
         },
         "papillon": {
             "everlux": 359,
@@ -587,37 +587,36 @@
             "gaoler": 39
         },
         "pinstripe": {
-            "modern": 22,
             "gaoler": 32,
             "banescale": 45,
             "aberration": 226,
             "undertide": 121,
             "sandsurge": 202,
             "dusthide": 308,
-            "everlux": 365
+            "everlux": 365,
+            "modern": 22
         },
         "poison": {
-            "modern": 11,
             "gaoler": 174,
             "banescale": 53,
             "veilspun": 140,
             "aberration": 227,
             "undertide": 131,
             "dusthide": 555,
-            "everlux": 370
+            "everlux": 370,
+            "modern": 11
         },
         "python": {
-            "modern": 23,
             "aether": 160,
             "sandsurge": 203,
             "auraboa": 255,
             "dusthide": 556,
             "everlux": 364,
             "cirrus": 430,
-            "thorntail": 478
+            "thorntail": 478,
+            "modern": 23
         },
         "sailfish": {
-            "modern": 492,
             "gaoler": 498,
             "veilspun": 500,
             "aberration": 493,
@@ -630,10 +629,10 @@
             "cirrus": 496,
             "vigil": 538,
             "thorntail": 482,
-            "chorus": 583
+            "chorus": 583,
+            "modern": 492
         },
         "skink": {
-            "modern": 15,
             "gaoler": 177,
             "banescale": 52,
             "veilspun": 67,
@@ -645,10 +644,10 @@
             "cirrus": 437,
             "vigil": 539,
             "thorntail": 483,
-            "chorus": 600
+            "chorus": 600,
+            "modern": 15
         },
         "slime": {
-            "modern": 41,
             "gaoler": 178,
             "veilspun": 141,
             "aberration": 106,
@@ -656,10 +655,10 @@
             "sandsurge": 208,
             "auraboa": 503,
             "dusthide": 558,
-            "everlux": 368
+            "everlux": 368,
+            "modern": 41
         },
         "soil": {
-            "modern": 400,
             "gaoler": 406,
             "banescale": 404,
             "veilspun": 409,
@@ -672,18 +671,18 @@
             "everlux": 410,
             "cirrus": 438,
             "thorntail": 484,
-            "chorus": 601
+            "chorus": 601,
+            "modern": 400
         },
         "stitched": {
-            "modern": 59,
             "gaoler": 180,
             "veilspun": 66,
             "aberration": 107,
             "undertide": 282,
-            "aether": 165
+            "aether": 165,
+            "modern": 59
         },
         "tide": {
-            "modern": 114,
             "gaoler": 172,
             "banescale": 184,
             "aberration": 231,
@@ -692,12 +691,12 @@
             "dusthide": 561,
             "everlux": 373,
             "thorntail": 486,
-            "chorus": 604
+            "chorus": 604,
+            "modern": 114
         }
     },
     "rare": {
         "crystal": {
-            "modern": 7,
             "gaoler": 37,
             "banescale": 182,
             "veilspun": 146,
@@ -707,7 +706,8 @@
             "sandsurge": 399,
             "dusthide": 547,
             "everlux": 352,
-            "chorus": 590
+            "chorus": 590,
+            "modern": 7
         },
         "dimension": {
             "vigil": 528,
@@ -721,7 +721,6 @@
             "thorntail": 461
         },
         "harlequin": {
-            "modern": 170,
             "gaoler": 379,
             "aberration": 224,
             "undertide": 280,
@@ -730,7 +729,8 @@
             "auraboa": 247,
             "dusthide": 298,
             "cirrus": 427,
-            "chorus": 592
+            "chorus": 592,
+            "modern": 170
         },
         "iridescent": {
             "modern": 1
@@ -739,7 +739,6 @@
             "chorus": 569
         },
         "metallic": {
-            "modern": 17,
             "banescale": 49,
             "undertide": 278,
             "aether": 157,
@@ -748,10 +747,10 @@
             "everlux": 617,
             "cirrus": 429,
             "vigil": 533,
-            "chorus": 608
+            "chorus": 608,
+            "modern": 17
         },
         "petals": {
-            "modern": 13,
             "banescale": 51,
             "veilspun": 143,
             "undertide": 281,
@@ -760,34 +759,35 @@
             "dusthide": 304,
             "everlux": 360,
             "thorntail": 475,
-            "chorus": 596
+            "chorus": 596,
+            "modern": 13
         },
         "petrified": {
-            "modern": 318,
             "sandsurge": 449,
             "auraboa": 502,
             "dusthide": 309,
             "everlux": 361,
-            "chorus": 582
+            "chorus": 582,
+            "modern": 318
         },
         "pharaoh": {
-            "modern": 87,
             "banescale": 185,
             "veilspun": 383,
             "aberration": 101,
             "undertide": 120,
             "dusthide": 554,
             "everlux": 362,
-            "thorntail": 476
+            "thorntail": 476,
+            "modern": 87
         },
         "starmap": {
-            "modern": 24,
             "veilspun": 65,
             "aberration": 230,
             "undertide": 273,
             "aether": 168,
             "auraboa": 263,
-            "everlux": 371
+            "everlux": 371,
+            "modern": 24
         },
         "throne": {
             "everlux": 377
@@ -796,7 +796,6 @@
             "aether": 166
         },
         "wasp": {
-            "modern": 20,
             "gaoler": 28,
             "veilspun": 68,
             "aberration": 108,
@@ -805,7 +804,8 @@
             "sandsurge": 207,
             "dusthide": 310,
             "cirrus": 433,
-            "chorus": 585
+            "chorus": 585,
+            "modern": 20
         },
         "wicker": {
             "auraboa": 262
@@ -822,7 +822,6 @@
             "thorntail": 458
         },
         "blend": {
-            "modern": 42,
             "gaoler": 86,
             "banescale": 85,
             "veilspun": 61,
@@ -835,10 +834,10 @@
             "everlux": 347,
             "cirrus": 422,
             "vigil": 529,
-            "thorntail": 469
+            "thorntail": 469,
+            "modern": 42
         },
         "chess": {
-            "modern": 412,
             "gaoler": 379,
             "banescale": 455,
             "veilspun": 456,
@@ -849,18 +848,18 @@
             "auraboa": 454,
             "dusthide": 293,
             "vigil": 515,
-            "chorus": 571
+            "chorus": 571,
+            "modern": 412
         },
         "clouded": {
-            "modern": 40,
             "gaoler": 180,
             "banescale": 109,
             "veilspun": 142,
             "aberration": 220,
-            "vigil": 531
+            "vigil": 531,
+            "modern": 40
         },
         "edged": {
-            "modern": 26,
             "gaoler": 73,
             "banescale": 48,
             "veilspun": 62,
@@ -868,10 +867,10 @@
             "auraboa": 249,
             "dusthide": 302,
             "everlux": 355,
-            "chorus": 597
+            "chorus": 597,
+            "modern": 26
         },
         "eye spots": {
-            "modern": 3,
             "gaoler": 77,
             "banescale": 75,
             "veilspun": 76,
@@ -879,18 +878,18 @@
             "undertide": 265,
             "aether": 169,
             "sandsurge": 196,
-            "vigil": 513
+            "vigil": 513,
+            "modern": 3
         },
         "freckle": {
-            "modern": 4,
             "banescale": 147,
             "veilspun": 143,
             "aberration": 98,
             "undertide": 132,
-            "dusthide": 294
+            "dusthide": 294,
+            "modern": 4
         },
         "lacquer": {
-            "modern": 450,
             "gaoler": 382,
             "banescale": 452,
             "veilspun": 453,
@@ -904,10 +903,10 @@
             "cirrus": 435,
             "vigil": 544,
             "thorntail": 487,
-            "chorus": 605
+            "chorus": 605,
+            "modern": 450
         },
         "larvae": {
-            "modern": 609,
             "gaoler": 392,
             "banescale": 388,
             "veilspun": 385,
@@ -919,17 +918,18 @@
             "dusthide": 389,
             "everlux": 351,
             "vigil": 514,
-            "chorus": 570
+            "chorus": 570,
+            "modern": 609
         },
         "marbled": {
-            "modern": 57,
             "gaoler": 178,
             "aberration": 103,
             "undertide": 134,
             "sandsurge": 209,
             "dusthide": 559,
             "vigil": 539,
-            "chorus": 603
+            "chorus": 603,
+            "modern": 57
         },
         "mottle": {
             "banescale": 47,
@@ -941,7 +941,6 @@
             "chorus": 593
         },
         "paint": {
-            "modern": 10,
             "gaoler": 31,
             "undertide": 272,
             "aether": 159,
@@ -952,10 +951,10 @@
             "cirrus": 428,
             "vigil": 535,
             "thorntail": 477,
-            "chorus": 598
+            "chorus": 598,
+            "modern": 10
         },
         "peregrine": {
-            "modern": 11,
             "gaoler": 30,
             "banescale": 80,
             "veilspun": 139,
@@ -965,13 +964,13 @@
             "sandsurge": 448,
             "auraboa": 243,
             "dusthide": 301,
-            "everlux": 618
+            "everlux": 618,
+            "modern": 11
         },
         "roan": {
             "cirrus": 439
         },
         "safari": {
-            "modern": 18,
             "gaoler": 175,
             "banescale": 50,
             "aberration": 104,
@@ -979,7 +978,8 @@
             "aether": 332,
             "sandsurge": 204,
             "dusthide": 314,
-            "cirrus": 415
+            "cirrus": 415,
+            "modern": 18
         },
         "signal": {
             "thorntail": 490
@@ -997,7 +997,6 @@
             "gaoler": 29
         },
         "striation": {
-            "modern": 21,
             "gaoler": 35,
             "banescale": 74,
             "veilspun": 63,
@@ -1009,10 +1008,10 @@
             "dusthide": 560,
             "vigil": 541,
             "thorntail": 485,
-            "chorus": 606
+            "chorus": 606,
+            "modern": 21
         },
         "stripes": {
-            "modern": 2,
             "gaoler": 36,
             "banescale": 46,
             "undertide": 275,
@@ -1020,7 +1019,8 @@
             "sandsurge": 211,
             "auraboa": 259,
             "everlux": 374,
-            "cirrus": 436
+            "cirrus": 436,
+            "modern": 2
         },
         "thread": {
             "aether": 162,
@@ -1033,7 +1033,6 @@
             "banescale": 54
         },
         "blaze": {
-            "modern": 213,
             "gaoler": 216,
             "banescale": 215,
             "veilspun": 219,
@@ -1045,10 +1044,10 @@
             "cirrus": 421,
             "vigil": 525,
             "thorntail": 467,
-            "chorus": 574
+            "chorus": 574,
+            "modern": 213
         },
         "breakup": {
-            "modern": 58,
             "gaoler": 38,
             "banescale": 342,
             "veilspun": 344,
@@ -1057,7 +1056,8 @@
             "sandsurge": 200,
             "auraboa": 252,
             "dusthide": 343,
-            "chorus": 586
+            "chorus": 586,
+            "modern": 58
         },
         "carousel": {
             "cirrus": 418
@@ -1066,12 +1066,12 @@
             "chorus": 568
         },
         "choir": {
-            "modern": 337,
             "veilspun": 338,
             "dusthide": 549,
             "everlux": 346,
             "cirrus": 420,
-            "thorntail": 466
+            "thorntail": 466,
+            "modern": 337
         },
         "coil": {
             "dusthide": 205,
@@ -1083,7 +1083,6 @@
             "thorntail": 463
         },
         "current": {
-            "modern": 6,
             "gaoler": 78,
             "banescale": 79,
             "aberration": 222,
@@ -1094,10 +1093,10 @@
             "everlux": 366,
             "cirrus": 432,
             "vigil": 540,
-            "thorntail": 481
+            "thorntail": 481,
+            "modern": 6
         },
         "daub": {
-            "modern": 7,
             "gaoler": 34,
             "banescale": 181,
             "veilspun": 145,
@@ -1110,7 +1109,8 @@
             "everlux": 348,
             "cirrus": 417,
             "vigil": 512,
-            "thorntail": 460
+            "thorntail": 460,
+            "modern": 7
         },
         "diamondback": {
             "sandsurge": 206,
@@ -1128,7 +1128,6 @@
             "thorntail": 471
         },
         "eel": {
-            "modern": 84,
             "gaoler": 174,
             "banescale": 183,
             "aberration": 105,
@@ -1136,10 +1135,10 @@
             "aether": 322,
             "sandsurge": 447,
             "dusthide": 311,
-            "vigil": 536
+            "vigil": 536,
+            "modern": 84
         },
         "flair": {
-            "modern": 82,
             "gaoler": 111,
             "aberration": 112,
             "undertide": 267,
@@ -1148,10 +1147,10 @@
             "auraboa": 245,
             "everlux": 350,
             "cirrus": 423,
-            "chorus": 589
+            "chorus": 589,
+            "modern": 82
         },
         "hawkmoth": {
-            "modern": 517,
             "gaoler": 523,
             "banescale": 521,
             "veilspun": 72,
@@ -1162,10 +1161,10 @@
             "auraboa": 520,
             "dusthide": 522,
             "everlux": 369,
-            "chorus": 602
+            "chorus": 602,
+            "modern": 517
         },
         "hex": {
-            "modern": 14,
             "gaoler": 27,
             "banescale": 81,
             "veilspun": 83,
@@ -1173,10 +1172,10 @@
             "undertide": 123,
             "aether": 325,
             "auraboa": 246,
-            "dusthide": 297
+            "dusthide": 297,
+            "modern": 14
         },
         "hypnotic": {
-            "modern": 9,
             "gaoler": 396,
             "banescale": 395,
             "veilspun": 64,
@@ -1188,16 +1187,17 @@
             "dusthide": 562,
             "cirrus": 434,
             "vigil": 542,
-            "thorntail": 488
+            "thorntail": 488,
+            "modern": 9
         },
         "noxtide": {
-            "modern": 24,
             "gaoler": 381,
             "aberration": 100,
             "undertide": 126,
             "aether": 158,
             "sandsurge": 199,
-            "everlux": 357
+            "everlux": 357,
+            "modern": 24
         },
         "oxidize": {
             "vigil": 534
@@ -1212,7 +1212,6 @@
             "auraboa": 251
         },
         "rosette": {
-            "modern": 19,
             "gaoler": 33,
             "banescale": 44,
             "veilspun": 383,
@@ -1224,10 +1223,10 @@
             "dusthide": 550,
             "everlux": 510,
             "vigil": 530,
-            "thorntail": 472
+            "thorntail": 472,
+            "modern": 19
         },
         "saddle": {
-            "modern": 232,
             "gaoler": 171,
             "banescale": 235,
             "veilspun": 236,
@@ -1238,10 +1237,10 @@
             "auraboa": 239,
             "everlux": 615,
             "thorntail": 462,
-            "chorus": 572
+            "chorus": 572,
+            "modern": 232
         },
         "saturn": {
-            "modern": 15,
             "gaoler": 564,
             "banescale": 563,
             "veilspun": 65,
@@ -1251,10 +1250,10 @@
             "sandsurge": 197,
             "auraboa": 566,
             "dusthide": 300,
-            "everlux": 358
+            "everlux": 358,
+            "modern": 15
         },
         "seraph": {
-            "modern": 5,
             "banescale": 43,
             "veilspun": 339,
             "aberration": 228,
@@ -1265,10 +1264,10 @@
             "everlux": 353,
             "cirrus": 419,
             "thorntail": 465,
-            "chorus": 588
+            "chorus": 588,
+            "modern": 5
         },
         "silkspot": {
-            "modern": 610,
             "undertide": 614,
             "aether": 611,
             "sandsurge": 612,
@@ -1277,10 +1276,10 @@
             "everlux": 354,
             "cirrus": 414,
             "vigil": 526,
-            "thorntail": 468
+            "thorntail": 468,
+            "modern": 610
         },
         "tear": {
-            "modern": 505,
             "banescale": 56,
             "veilspun": 509,
             "sandsurge": 445,
@@ -1289,7 +1288,8 @@
             "everlux": 508,
             "cirrus": 431,
             "thorntail": 479,
-            "chorus": 580
+            "chorus": 580,
+            "modern": 505
         },
         "vivid": {
             "veilspun": 69
@@ -1300,24 +1300,23 @@
     },
     "limited": {
         "affection": {
-            "modern": 411,
-            "auraboa": 279
+            "auraboa": 279,
+            "modern": 411
         },
         "fissure": {
-            "modern": 88,
             "veilspun": 377,
             "aberration": 97,
             "undertide": 268,
             "aether": 324,
             "sandsurge": 186,
             "dusthide": 298,
-            "chorus": 591
+            "chorus": 591,
+            "modern": 88
         },
         "flick": {
             "chorus": 607
         },
         "foam": {
-            "modern": 113,
             "gaoler": 172,
             "banescale": 184,
             "aberration": 224,
@@ -1326,7 +1325,8 @@
             "dusthide": 561,
             "everlux": 373,
             "thorntail": 486,
-            "chorus": 604
+            "chorus": 604,
+            "modern": 113
         },
         "hatch": {
             "vigil": 527,
@@ -1336,7 +1336,6 @@
             "aether": 167
         },
         "loam": {
-            "modern": 400,
             "gaoler": 406,
             "banescale": 404,
             "veilspun": 409,
@@ -1349,7 +1348,8 @@
             "everlux": 410,
             "cirrus": 438,
             "thorntail": 484,
-            "chorus": 601
+            "chorus": 601,
+            "modern": 400
         },
         "loop": {
             "veilspun": 70,
@@ -1359,16 +1359,15 @@
             "chorus": 577
         },
         "malachite": {
-            "modern": 237,
             "undertide": 264,
             "aether": 329,
             "sandsurge": 195,
             "dusthide": 546,
             "everlux": 352,
-            "chorus": 573
+            "chorus": 573,
+            "modern": 237
         },
         "marlin": {
-            "modern": 492,
             "gaoler": 498,
             "veilspun": 500,
             "aberration": 493,
@@ -1381,20 +1380,20 @@
             "cirrus": 496,
             "vigil": 537,
             "thorntail": 482,
-            "chorus": 583
+            "chorus": 583,
+            "modern": 492
         },
         "morph": {
-            "modern": 23,
             "aether": 160,
             "sandsurge": 203,
             "auraboa": 255,
             "dusthide": 556,
             "everlux": 362,
             "cirrus": 430,
-            "thorntail": 478
+            "thorntail": 478,
+            "modern": 23
         },
         "myrid": {
-            "modern": 110,
             "gaoler": 290,
             "banescale": 289,
             "veilspun": 291,
@@ -1403,10 +1402,10 @@
             "aether": 151,
             "sandsurge": 188,
             "auraboa": 240,
-            "chorus": 595
+            "chorus": 595,
+            "modern": 110
         },
         "paisley": {
-            "modern": 136,
             "banescale": 137,
             "veilspun": 138,
             "aberration": 227,
@@ -1415,24 +1414,24 @@
             "sandsurge": 394,
             "auraboa": 244,
             "dusthide": 548,
-            "thorntail": 470
+            "thorntail": 470,
+            "modern": 136
         },
         "parade": {
             "dusthide": 317
         },
         "patchwork": {
-            "modern": 59,
             "gaoler": 179,
             "veilspun": 67,
             "aberration": 107,
             "undertide": 280,
-            "aether": 165
+            "aether": 165,
+            "modern": 59
         },
         "rings": {
             "undertide": 133
         },
         "sludge": {
-            "modern": 41,
             "gaoler": 177,
             "veilspun": 141,
             "aberration": 106,
@@ -1440,13 +1439,13 @@
             "sandsurge": 208,
             "auraboa": 503,
             "dusthide": 558,
-            "everlux": 370
+            "everlux": 370,
+            "modern": 41
         },
         "spade": {
             "aberration": 93
         },
         "spinner": {
-            "modern": 16,
             "gaoler": 176,
             "banescale": 52,
             "veilspun": 68,
@@ -1458,7 +1457,8 @@
             "cirrus": 437,
             "vigil": 538,
             "thorntail": 483,
-            "chorus": 600
+            "chorus": 600,
+            "modern": 16
         },
         "spirit": {
             "gaoler": 39
@@ -1473,27 +1473,26 @@
             "chorus": 594
         },
         "toxin": {
-            "modern": 12,
             "gaoler": 173,
             "banescale": 53,
             "veilspun": 140,
             "aberration": 230,
             "undertide": 131,
             "dusthide": 555,
-            "everlux": 375
+            "everlux": 375,
+            "modern": 12
         },
         "trail": {
-            "modern": 22,
             "gaoler": 32,
             "banescale": 45,
             "aberration": 231,
             "undertide": 121,
             "sandsurge": 202,
             "dusthide": 308,
-            "everlux": 368
+            "everlux": 368,
+            "modern": 22
         },
         "weaver": {
-            "modern": 283,
             "gaoler": 286,
             "banescale": 285,
             "veilspun": 288,
@@ -1505,12 +1504,12 @@
             "dusthide": 303,
             "cirrus": 425,
             "thorntail": 474,
-            "chorus": 581
+            "chorus": 581,
+            "modern": 283
         }
     },
     "rare": {
         "alloy": {
-            "modern": 17,
             "banescale": 49,
             "undertide": 278,
             "aether": 157,
@@ -1519,10 +1518,10 @@
             "everlux": 617,
             "cirrus": 429,
             "vigil": 533,
-            "chorus": 608
+            "chorus": 608,
+            "modern": 17
         },
         "bee": {
-            "modern": 20,
             "gaoler": 28,
             "veilspun": 60,
             "aberration": 108,
@@ -1531,10 +1530,10 @@
             "sandsurge": 207,
             "dusthide": 310,
             "cirrus": 433,
-            "chorus": 585
+            "chorus": 585,
+            "modern": 20
         },
         "butterfly": {
-            "modern": 13,
             "banescale": 51,
             "veilspun": 144,
             "undertide": 281,
@@ -1543,25 +1542,25 @@
             "dusthide": 304,
             "everlux": 359,
             "thorntail": 475,
-            "chorus": 596
+            "chorus": 596,
+            "modern": 13
         },
         "chalice": {
             "thorntail": 489
         },
         "constellation": {
-            "modern": 25,
             "veilspun": 66,
             "aberration": 221,
             "undertide": 273,
             "aether": 168,
             "auraboa": 263,
-            "everlux": 372
+            "everlux": 372,
+            "modern": 25
         },
         "crown": {
             "everlux": 378
         },
         "facet": {
-            "modern": 8,
             "gaoler": 37,
             "banescale": 182,
             "veilspun": 146,
@@ -1571,13 +1570,13 @@
             "sandsurge": 399,
             "dusthide": 547,
             "everlux": 349,
-            "chorus": 590
+            "chorus": 590,
+            "modern": 8
         },
         "flicker": {
             "aether": 166
         },
         "jester": {
-            "modern": 170,
             "gaoler": 380,
             "aberration": 225,
             "undertide": 282,
@@ -1586,31 +1585,32 @@
             "auraboa": 247,
             "dusthide": 299,
             "cirrus": 427,
-            "chorus": 592
+            "chorus": 592,
+            "modern": 170
         },
         "kylix": {
             "chorus": 569
         },
         "lode": {
-            "modern": 318,
             "sandsurge": 449,
             "auraboa": 502,
             "dusthide": 309,
             "everlux": 360,
-            "chorus": 582
+            "chorus": 582,
+            "modern": 318
         },
         "lumen": {
             "thorntail": 461
         },
         "sarcophagus": {
-            "modern": 87,
             "banescale": 185,
             "veilspun": 365,
             "aberration": 101,
             "undertide": 120,
             "dusthide": 554,
             "everlux": 363,
-            "thorntail": 476
+            "thorntail": 476,
+            "modern": 87
         },
         "shimmer": {
             "modern": 1
@@ -1639,7 +1639,6 @@
             "chorus": 629
         },
         "contour": {
-            "modern": 13,
             "gaoler": 157,
             "banescale": 46,
             "veilspun": 392,
@@ -1647,12 +1646,13 @@
             "undertide": 249,
             "aether": 136,
             "auraboa": 230,
-            "chorus": 635
+            "chorus": 635,
+            "modern": 13
         },
         "darts": {
-            "modern": 484,
             "sandsurge": 177,
-            "chorus": 636
+            "chorus": 636,
+            "modern": 484
         },
         "kumo": {
             "aberration": 80,
@@ -1664,7 +1664,6 @@
             "chorus": 668
         },
         "peacock": {
-            "modern": 24,
             "banescale": 106,
             "veilspun": 60,
             "aberration": 90,
@@ -1672,12 +1671,13 @@
             "auraboa": 237,
             "everlux": 368,
             "cirrus": 450,
-            "thorntail": 518
+            "thorntail": 518,
+            "modern": 24
         },
         "points": {
-            "modern": 107,
             "aether": 146,
-            "everlux": 369
+            "everlux": 369,
+            "modern": 107
         },
         "quagga": {
             "cirrus": 460,
@@ -1690,13 +1690,13 @@
             "auraboa": 225
         },
         "thylacine": {
-            "modern": 11,
             "gaoler": 29,
             "aberration": 93,
             "aether": 334,
             "sandsurge": 179,
             "dusthide": 609,
-            "chorus": 669
+            "chorus": 669,
+            "modern": 11
         },
         "topcoat": {
             "undertide": 264,
@@ -1707,7 +1707,6 @@
             "banescale": 39
         },
         "underbelly": {
-            "modern": 5,
             "gaoler": 31,
             "banescale": 52,
             "veilspun": 70,
@@ -1721,7 +1720,8 @@
             "cirrus": 434,
             "vigil": 546,
             "thorntail": 529,
-            "chorus": 644
+            "chorus": 644,
+            "modern": 5
         },
         "wool": {
             "dusthide": 618,
@@ -1749,14 +1749,14 @@
             "cirrus": 436
         },
         "crackle": {
-            "modern": 6,
             "banescale": 50,
             "veilspun": 58,
             "undertide": 115,
             "aether": 320,
             "auraboa": 231,
             "cirrus": 438,
-            "thorntail": 502
+            "thorntail": 502,
+            "modern": 6
         },
         "crest": {
             "undertide": 250,
@@ -1782,7 +1782,6 @@
             "chorus": 666
         },
         "gecko": {
-            "modern": 411,
             "gaoler": 417,
             "banescale": 415,
             "veilspun": 420,
@@ -1794,18 +1793,18 @@
             "dusthide": 416,
             "everlux": 359,
             "vigil": 560,
-            "thorntail": 508
+            "thorntail": 508,
+            "modern": 411
         },
         "gembond": {
-            "modern": 4,
             "undertide": 123,
             "aether": 137,
             "sandsurge": 176,
             "dusthide": 287,
-            "everlux": 362
+            "everlux": 362,
+            "modern": 4
         },
         "ghost": {
-            "modern": 20,
             "gaoler": 25,
             "banescale": 47,
             "veilspun": 131,
@@ -1816,7 +1815,8 @@
             "cirrus": 442,
             "vigil": 561,
             "thorntail": 509,
-            "chorus": 665
+            "chorus": 665,
+            "modern": 20
         },
         "jellyfish": {
             "undertide": 269,
@@ -1824,19 +1824,19 @@
             "chorus": 656
         },
         "lace": {
-            "modern": 16,
             "banescale": 44,
             "aether": 142,
             "sandsurge": 187,
-            "dusthide": 605
+            "dusthide": 605,
+            "modern": 16
         },
         "okapi": {
-            "modern": 9,
             "veilspun": 59,
             "undertide": 129,
             "sandsurge": 182,
             "dusthide": 284,
-            "cirrus": 447
+            "cirrus": 447,
+            "modern": 9
         },
         "paradise": {
             "auraboa": 219,
@@ -1857,37 +1857,36 @@
             "vigil": 574
         },
         "ringlets": {
-            "modern": 23,
             "gaoler": 30,
             "banescale": 40,
             "undertide": 120,
-            "dusthide": 294
+            "dusthide": 294,
+            "modern": 23
         },
         "rooster": {
             "vigil": 550
         },
         "runes": {
-            "modern": 14,
             "gaoler": 32,
             "veilspun": 57,
             "undertide": 114,
             "sandsurge": 178,
             "everlux": 372,
             "cirrus": 462,
-            "thorntail": 520
+            "thorntail": 520,
+            "modern": 14
         },
         "smoke": {
-            "modern": 7,
             "gaoler": 28,
             "undertide": 260,
             "aether": 151,
             "sandsurge": 469,
             "auraboa": 240,
             "dusthide": 297,
-            "everlux": 375
+            "everlux": 375,
+            "modern": 7
         },
         "sparkle": {
-            "modern": 97,
             "gaoler": 99,
             "banescale": 98,
             "veilspun": 100,
@@ -1897,10 +1896,10 @@
             "sandsurge": 193,
             "dusthide": 292,
             "everlux": 377,
-            "cirrus": 461
+            "cirrus": 461,
+            "modern": 97
         },
         "spines": {
-            "modern": 8,
             "banescale": 160,
             "aberration": 206,
             "undertide": 261,
@@ -1910,7 +1909,8 @@
             "dusthide": 298,
             "everlux": 378,
             "thorntail": 525,
-            "chorus": 651
+            "chorus": 651,
+            "modern": 8
         },
         "stinger": {
             "undertide": 262,
@@ -2016,7 +2016,6 @@
             "vigil": 613
         },
         "capsule": {
-            "modern": 18,
             "gaoler": 75,
             "banescale": 74,
             "veilspun": 56,
@@ -2026,7 +2025,8 @@
             "sandsurge": 410,
             "auraboa": 229,
             "dusthide": 600,
-            "vigil": 545
+            "vigil": 545,
+            "modern": 18
         },
         "carnivore": {
             "gaoler": 166,
@@ -2065,7 +2065,6 @@
             "chorus": 646
         },
         "firebreather": {
-            "modern": 161,
             "gaoler": 303,
             "banescale": 304,
             "veilspun": 302,
@@ -2075,16 +2074,17 @@
             "sandsurge": 305,
             "auraboa": 233,
             "vigil": 559,
-            "chorus": 663
+            "chorus": 663,
+            "modern": 161
         },
         "firefly": {
-            "modern": 22,
             "veilspun": 61,
             "aberration": 85,
             "undertide": 253,
             "aether": 328,
             "sandsurge": 473,
-            "auraboa": 232
+            "auraboa": 232,
+            "modern": 22
         },
         "flameforger": {
             "banescale": 196,
@@ -2101,13 +2101,13 @@
             "thorntail": 506
         },
         "flecks": {
-            "modern": 103,
             "veilspun": 64,
             "aberration": 104,
             "undertide": 112,
             "aether": 323,
             "sandsurge": 474,
-            "chorus": 664
+            "chorus": 664,
+            "modern": 103
         },
         "flutter": {
             "aether": 141,
@@ -2132,14 +2132,13 @@
             "chorus": 670
         },
         "keel": {
-            "modern": 53,
             "undertide": 268,
             "aether": 139,
             "sandsurge": 186,
-            "auraboa": 234
+            "auraboa": 234,
+            "modern": 53
         },
         "magpie": {
-            "modern": 584,
             "gaoler": 592,
             "banescale": 588,
             "veilspun": 596,
@@ -2152,7 +2151,8 @@
             "everlux": 591,
             "cirrus": 589,
             "vigil": 597,
-            "thorntail": 594
+            "thorntail": 594,
+            "modern": 584
         },
         "mandibles": {
             "aether": 143,
@@ -2188,14 +2188,14 @@
             "dusthide": 290
         },
         "polkadot": {
-            "modern": 168,
             "aberration": 79,
             "sandsurge": 475,
             "auraboa": 238,
             "dusthide": 293,
             "everlux": 370,
             "vigil": 571,
-            "thorntail": 519
+            "thorntail": 519,
+            "modern": 168
         },
         "polypore": {
             "aberration": 82,
@@ -2226,16 +2226,18 @@
             "auraboa": 244,
             "dusthide": 533,
             "everlux": 391,
-            "thorntail": 534
+            "cirrus": 682,
+            "thorntail": 534,
+            "chorus": 681
         },
         "scales": {
-            "modern": 15,
             "aberration": 92,
             "undertide": 257,
             "aether": 147,
             "auraboa": 239,
             "everlux": 373,
-            "cirrus": 433
+            "cirrus": 433,
+            "modern": 15
         },
         "scorpion": {
             "gaoler": 33
@@ -2256,13 +2258,13 @@
             "everlux": 374
         },
         "smirch": {
-            "modern": 19,
             "veilspun": 394,
             "aberration": 205,
             "undertide": 259,
             "aether": 150,
             "sandsurge": 192,
-            "vigil": 580
+            "vigil": 580,
+            "modern": 19
         },
         "squiggle": {
             "banescale": 42
@@ -2306,13 +2308,13 @@
             "chorus": 649
         },
         "veined": {
-            "modern": 38,
             "gaoler": 2,
             "veilspun": 134,
             "aberration": 91,
             "undertide": 113,
             "aether": 335,
-            "vigil": 579
+            "vigil": 579,
+            "modern": 38
         },
         "warrior": {
             "banescale": 313,
@@ -2368,10 +2370,10 @@
             "chorus": 661
         },
         "circuit": {
-            "modern": 1,
             "gaoler": 387,
             "undertide": 117,
-            "aether": 135
+            "aether": 135,
+            "modern": 1
         },
         "deco": {
             "cirrus": 440,
@@ -2384,7 +2386,6 @@
             "chorus": 637
         },
         "eclipse": {
-            "modern": 421,
             "gaoler": 622,
             "banescale": 619,
             "veilspun": 423,
@@ -2396,7 +2397,8 @@
             "dusthide": 603,
             "everlux": 353,
             "cirrus": 439,
-            "vigil": 557
+            "vigil": 557,
+            "modern": 421
         },
         "fans": {
             "gaoler": 3,
@@ -2406,20 +2408,20 @@
             "aether": 322
         },
         "filigree": {
-            "modern": 21,
             "banescale": 43,
             "veilspun": 133,
-            "undertide": 116
+            "undertide": 116,
+            "modern": 21
         },
         "frills": {
             "aberration": 86
         },
         "glimmer": {
-            "modern": 10,
             "gaoler": 101,
             "banescale": 95,
             "veilspun": 102,
-            "aberration": 94
+            "aberration": 94,
+            "modern": 10
         },
         "glitch": {
             "everlux": 356,
@@ -2429,10 +2431,10 @@
             "chorus": 655
         },
         "glowtail": {
-            "modern": 54,
             "aberration": 89,
             "aether": 138,
-            "dusthide": 279
+            "dusthide": 279,
+            "modern": 54
         },
         "gnarlhorns": {
             "gaoler": 27,
@@ -2455,13 +2457,13 @@
             "chorus": 631
         },
         "koi": {
-            "modern": 73,
             "veilspun": 108,
             "aberration": 203,
             "undertide": 254,
             "aether": 325,
             "auraboa": 235,
-            "dusthide": 604
+            "dusthide": 604,
+            "modern": 73
         },
         "medusa": {
             "veilspun": 393,
@@ -2487,13 +2489,13 @@
             "chorus": 659
         },
         "opal": {
-            "modern": 17,
             "gaoler": 37,
             "veilspun": 62,
             "undertide": 247,
             "auraboa": 236,
             "dusthide": 285,
-            "chorus": 667
+            "chorus": 667,
+            "modern": 17
         },
         "ornaments": {
             "gaoler": 491,
@@ -2530,14 +2532,14 @@
             "thorntail": 521
         },
         "soap": {
-            "modern": 105,
             "gaoler": 388,
             "banescale": 159,
             "veilspun": 395,
             "undertide": 124,
             "aether": 338,
             "sandsurge": 180,
-            "chorus": 650
+            "chorus": 650,
+            "modern": 105
         },
         "space": {
             "aether": 149,
@@ -2565,7 +2567,6 @@
             "cirrus": 459
         },
         "stained": {
-            "modern": 12,
             "gaoler": 71,
             "banescale": 69,
             "veilspun": 72,
@@ -2577,7 +2578,8 @@
             "dusthide": 274,
             "everlux": 357,
             "thorntail": 526,
-            "chorus": 652
+            "chorus": 652,
+            "modern": 12
         },
         "tentacles": {
             "undertide": 125,
@@ -2593,11 +2595,11 @@
             "chorus": 626
         },
         "wish": {
-            "modern": 213,
             "aether": 155,
             "everlux": 383,
             "vigil": 581,
-            "thorntail": 530
+            "thorntail": 530,
+            "modern": 213
         },
         "wraith": {
             "banescale": 48

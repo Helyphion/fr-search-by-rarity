@@ -1,0 +1,1927 @@
+<select name="winggene-17" data-breeds="17" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="28">
+Bee (Gaoler)
+</option>
+<option  value="216">
+Blaze (Gaoler)
+</option>
+<option  value="86">
+Blend (Gaoler)
+</option>
+<option  value="38">
+Breakup (Gaoler)
+</option>
+<option  value="379">
+Chess (Gaoler)
+</option>
+<option  value="180">
+Clouded (Gaoler)
+</option>
+<option  value="78">
+Current (Gaoler)
+</option>
+<option  value="34">
+Daub (Gaoler)
+</option>
+<option  value="73">
+Edged (Gaoler)
+</option>
+<option  value="174">
+Eel (Gaoler)
+</option>
+<option  value="77">
+Eye Spots (Gaoler)
+</option>
+<option  value="37">
+Facet (Gaoler)
+</option>
+<option  value="111">
+Flair (Gaoler)
+</option>
+<option  value="172">
+Foam (Gaoler)
+</option>
+<option  value="523">
+Hawkmoth (Gaoler)
+</option>
+<option  value="27">
+Hex (Gaoler)
+</option>
+<option  value="396">
+Hypnotic (Gaoler)
+</option>
+<option  value="380">
+Jester (Gaoler)
+</option>
+<option  value="382">
+Lacquer (Gaoler)
+</option>
+<option  value="392">
+Larvae (Gaoler)
+</option>
+<option  value="406">
+Loam (Gaoler)
+</option>
+<option  value="178">
+Marbled (Gaoler)
+</option>
+<option  value="498">
+Marlin (Gaoler)
+</option>
+<option  value="290">
+Myrid (Gaoler)
+</option>
+<option  value="381">
+Noxtide (Gaoler)
+</option>
+<option  value="31">
+Paint (Gaoler)
+</option>
+<option  value="179">
+Patchwork (Gaoler)
+</option>
+<option  value="30">
+Peregrine (Gaoler)
+</option>
+<option  value="33">
+Rosette (Gaoler)
+</option>
+<option  value="171">
+Saddle (Gaoler)
+</option>
+<option  value="175">
+Safari (Gaoler)
+</option>
+<option  value="564">
+Saturn (Gaoler)
+</option>
+<option  value="177">
+Sludge (Gaoler)
+</option>
+<option  value="176">
+Spinner (Gaoler)
+</option>
+<option  value="39">
+Spirit (Gaoler)
+</option>
+<option  value="29">
+Streak (Gaoler)
+</option>
+<option  value="35">
+Striation (Gaoler)
+</option>
+<option  value="36">
+Stripes (Gaoler)
+</option>
+<option  value="173">
+Toxin (Gaoler)
+</option>
+<option  value="32">
+Trail (Gaoler)
+</option>
+<option  value="286">
+Weaver (Gaoler)
+</option>
+</select>
+<select name="winggene-18" data-breeds="18" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="49">
+Alloy (Banescale)
+</option>
+<option  value="54">
+Arrow (Banescale)
+</option>
+<option  value="215">
+Blaze (Banescale)
+</option>
+<option  value="85">
+Blend (Banescale)
+</option>
+<option  value="342">
+Breakup (Banescale)
+</option>
+<option  value="51">
+Butterfly (Banescale)
+</option>
+<option  value="455">
+Chess (Banescale)
+</option>
+<option  value="109">
+Clouded (Banescale)
+</option>
+<option  value="79">
+Current (Banescale)
+</option>
+<option  value="181">
+Daub (Banescale)
+</option>
+<option  value="48">
+Edged (Banescale)
+</option>
+<option  value="183">
+Eel (Banescale)
+</option>
+<option  value="75">
+Eye Spots (Banescale)
+</option>
+<option  value="182">
+Facet (Banescale)
+</option>
+<option  value="184">
+Foam (Banescale)
+</option>
+<option  value="147">
+Freckle (Banescale)
+</option>
+<option  value="521">
+Hawkmoth (Banescale)
+</option>
+<option  value="81">
+Hex (Banescale)
+</option>
+<option  value="395">
+Hypnotic (Banescale)
+</option>
+<option  value="452">
+Lacquer (Banescale)
+</option>
+<option  value="388">
+Larvae (Banescale)
+</option>
+<option  value="404">
+Loam (Banescale)
+</option>
+<option  value="47">
+Mottle (Banescale)
+</option>
+<option  value="289">
+Myrid (Banescale)
+</option>
+<option  value="137">
+Paisley (Banescale)
+</option>
+<option  value="80">
+Peregrine (Banescale)
+</option>
+<option  value="44">
+Rosette (Banescale)
+</option>
+<option  value="235">
+Saddle (Banescale)
+</option>
+<option  value="50">
+Safari (Banescale)
+</option>
+<option  value="185">
+Sarcophagus (Banescale)
+</option>
+<option  value="563">
+Saturn (Banescale)
+</option>
+<option  value="43">
+Seraph (Banescale)
+</option>
+<option  value="52">
+Spinner (Banescale)
+</option>
+<option  value="74">
+Striation (Banescale)
+</option>
+<option  value="46">
+Stripes (Banescale)
+</option>
+<option  value="55">
+Sugarplum (Banescale)
+</option>
+<option  value="56">
+Tear (Banescale)
+</option>
+<option  value="53">
+Toxin (Banescale)
+</option>
+<option  value="45">
+Trail (Banescale)
+</option>
+<option  value="285">
+Weaver (Banescale)
+</option>
+</select>
+<select name="winggene-19" data-breeds="19" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="60">
+Bee (Veilspun)
+</option>
+<option  value="219">
+Blaze (Veilspun)
+</option>
+<option  value="61">
+Blend (Veilspun)
+</option>
+<option  value="344">
+Breakup (Veilspun)
+</option>
+<option  value="144">
+Butterfly (Veilspun)
+</option>
+<option  value="456">
+Chess (Veilspun)
+</option>
+<option  value="338">
+Choir (Veilspun)
+</option>
+<option  value="142">
+Clouded (Veilspun)
+</option>
+<option  value="66">
+Constellation (Veilspun)
+</option>
+<option  value="145">
+Daub (Veilspun)
+</option>
+<option  value="62">
+Edged (Veilspun)
+</option>
+<option  value="76">
+Eye Spots (Veilspun)
+</option>
+<option  value="146">
+Facet (Veilspun)
+</option>
+<option  value="377">
+Fissure (Veilspun)
+</option>
+<option  value="143">
+Freckle (Veilspun)
+</option>
+<option  value="72">
+Hawkmoth (Veilspun)
+</option>
+<option  value="83">
+Hex (Veilspun)
+</option>
+<option  value="64">
+Hypnotic (Veilspun)
+</option>
+<option  value="453">
+Lacquer (Veilspun)
+</option>
+<option  value="385">
+Larvae (Veilspun)
+</option>
+<option  value="409">
+Loam (Veilspun)
+</option>
+<option  value="70">
+Loop (Veilspun)
+</option>
+<option  value="500">
+Marlin (Veilspun)
+</option>
+<option  value="291">
+Myrid (Veilspun)
+</option>
+<option  value="138">
+Paisley (Veilspun)
+</option>
+<option  value="67">
+Patchwork (Veilspun)
+</option>
+<option  value="139">
+Peregrine (Veilspun)
+</option>
+<option  value="383">
+Rosette (Veilspun)
+</option>
+<option  value="236">
+Saddle (Veilspun)
+</option>
+<option  value="365">
+Sarcophagus (Veilspun)
+</option>
+<option  value="65">
+Saturn (Veilspun)
+</option>
+<option  value="339">
+Seraph (Veilspun)
+</option>
+<option  value="141">
+Sludge (Veilspun)
+</option>
+<option  value="68">
+Spinner (Veilspun)
+</option>
+<option  value="384">
+Spire (Veilspun)
+</option>
+<option  value="63">
+Striation (Veilspun)
+</option>
+<option  value="509">
+Tear (Veilspun)
+</option>
+<option  value="140">
+Toxin (Veilspun)
+</option>
+<option  value="69">
+Vivid (Veilspun)
+</option>
+<option  value="288">
+Weaver (Veilspun)
+</option>
+<option  value="71">
+Web (Veilspun)
+</option>
+</select>
+<select name="winggene-20" data-breeds="20" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="108">
+Bee (Aberration)
+</option>
+<option  value="214">
+Blaze (Aberration)
+</option>
+<option  value="91">
+Blend (Aberration)
+</option>
+<option  value="341">
+Breakup (Aberration)
+</option>
+<option  value="413">
+Chess (Aberration)
+</option>
+<option  value="220">
+Clouded (Aberration)
+</option>
+<option  value="221">
+Constellation (Aberration)
+</option>
+<option  value="222">
+Current (Aberration)
+</option>
+<option  value="89">
+Daub (Aberration)
+</option>
+<option  value="105">
+Eel (Aberration)
+</option>
+<option  value="223">
+Eye Spots (Aberration)
+</option>
+<option  value="90">
+Facet (Aberration)
+</option>
+<option  value="97">
+Fissure (Aberration)
+</option>
+<option  value="112">
+Flair (Aberration)
+</option>
+<option  value="224">
+Foam (Aberration)
+</option>
+<option  value="98">
+Freckle (Aberration)
+</option>
+<option  value="518">
+Hawkmoth (Aberration)
+</option>
+<option  value="94">
+Hex (Aberration)
+</option>
+<option  value="96">
+Hypnotic (Aberration)
+</option>
+<option  value="225">
+Jester (Aberration)
+</option>
+<option  value="451">
+Lacquer (Aberration)
+</option>
+<option  value="386">
+Larvae (Aberration)
+</option>
+<option  value="401">
+Loam (Aberration)
+</option>
+<option  value="103">
+Marbled (Aberration)
+</option>
+<option  value="493">
+Marlin (Aberration)
+</option>
+<option  value="226">
+Myrid (Aberration)
+</option>
+<option  value="100">
+Noxtide (Aberration)
+</option>
+<option  value="227">
+Paisley (Aberration)
+</option>
+<option  value="107">
+Patchwork (Aberration)
+</option>
+<option  value="92">
+Peregrine (Aberration)
+</option>
+<option  value="99">
+Rosette (Aberration)
+</option>
+<option  value="233">
+Saddle (Aberration)
+</option>
+<option  value="104">
+Safari (Aberration)
+</option>
+<option  value="101">
+Sarcophagus (Aberration)
+</option>
+<option  value="565">
+Saturn (Aberration)
+</option>
+<option  value="228">
+Seraph (Aberration)
+</option>
+<option  value="106">
+Sludge (Aberration)
+</option>
+<option  value="93">
+Spade (Aberration)
+</option>
+<option  value="229">
+Spinner (Aberration)
+</option>
+<option  value="95">
+Striation (Aberration)
+</option>
+<option  value="230">
+Toxin (Aberration)
+</option>
+<option  value="231">
+Trail (Aberration)
+</option>
+<option  value="102">
+Weaver (Aberration)
+</option>
+</select>
+<select name="winggene-21" data-breeds="21" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="278">
+Alloy (Undertide)
+</option>
+<option  value="125">
+Bee (Undertide)
+</option>
+<option  value="218">
+Blaze (Undertide)
+</option>
+<option  value="115">
+Blend (Undertide)
+</option>
+<option  value="281">
+Butterfly (Undertide)
+</option>
+<option  value="127">
+Chess (Undertide)
+</option>
+<option  value="273">
+Constellation (Undertide)
+</option>
+<option  value="130">
+Current (Undertide)
+</option>
+<option  value="117">
+Daub (Undertide)
+</option>
+<option  value="124">
+Eel (Undertide)
+</option>
+<option  value="265">
+Eye Spots (Undertide)
+</option>
+<option  value="118">
+Facet (Undertide)
+</option>
+<option  value="268">
+Fissure (Undertide)
+</option>
+<option  value="267">
+Flair (Undertide)
+</option>
+<option  value="114">
+Foam (Undertide)
+</option>
+<option  value="132">
+Freckle (Undertide)
+</option>
+<option  value="524">
+Hawkmoth (Undertide)
+</option>
+<option  value="123">
+Hex (Undertide)
+</option>
+<option  value="398">
+Hypnotic (Undertide)
+</option>
+<option  value="282">
+Jester (Undertide)
+</option>
+<option  value="276">
+Lacquer (Undertide)
+</option>
+<option  value="390">
+Larvae (Undertide)
+</option>
+<option  value="408">
+Loam (Undertide)
+</option>
+<option  value="264">
+Malachite (Undertide)
+</option>
+<option  value="134">
+Marbled (Undertide)
+</option>
+<option  value="499">
+Marlin (Undertide)
+</option>
+<option  value="135">
+Myrid (Undertide)
+</option>
+<option  value="126">
+Noxtide (Undertide)
+</option>
+<option  value="116">
+Pack (Undertide)
+</option>
+<option  value="272">
+Paint (Undertide)
+</option>
+<option  value="266">
+Paisley (Undertide)
+</option>
+<option  value="280">
+Patchwork (Undertide)
+</option>
+<option  value="122">
+Peregrine (Undertide)
+</option>
+<option  value="133">
+Rings (Undertide)
+</option>
+<option  value="269">
+Rosette (Undertide)
+</option>
+<option  value="128">
+Saddle (Undertide)
+</option>
+<option  value="129">
+Safari (Undertide)
+</option>
+<option  value="120">
+Sarcophagus (Undertide)
+</option>
+<option  value="270">
+Saturn (Undertide)
+</option>
+<option  value="119">
+Seraph (Undertide)
+</option>
+<option  value="614">
+Silkspot (Undertide)
+</option>
+<option  value="277">
+Spire (Undertide)
+</option>
+<option  value="274">
+Striation (Undertide)
+</option>
+<option  value="275">
+Stripes (Undertide)
+</option>
+<option  value="131">
+Toxin (Undertide)
+</option>
+<option  value="121">
+Trail (Undertide)
+</option>
+<option  value="271">
+Weaver (Undertide)
+</option>
+</select>
+<select name="winggene-22" data-breeds="22" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="157">
+Alloy (Aether)
+</option>
+<option  value="319">
+Bee (Aether)
+</option>
+<option  value="163">
+Blaze (Aether)
+</option>
+<option  value="148">
+Blend (Aether)
+</option>
+<option  value="155">
+Breakup (Aether)
+</option>
+<option  value="154">
+Butterfly (Aether)
+</option>
+<option  value="320">
+Chess (Aether)
+</option>
+<option  value="168">
+Constellation (Aether)
+</option>
+<option  value="321">
+Current (Aether)
+</option>
+<option  value="150">
+Daub (Aether)
+</option>
+<option  value="156">
+Edged (Aether)
+</option>
+<option  value="322">
+Eel (Aether)
+</option>
+<option  value="169">
+Eye Spots (Aether)
+</option>
+<option  value="323">
+Facet (Aether)
+</option>
+<option  value="324">
+Fissure (Aether)
+</option>
+<option  value="149">
+Flair (Aether)
+</option>
+<option  value="166">
+Flicker (Aether)
+</option>
+<option  value="164">
+Foam (Aether)
+</option>
+<option  value="519">
+Hawkmoth (Aether)
+</option>
+<option  value="325">
+Hex (Aether)
+</option>
+<option  value="326">
+Hypnotic (Aether)
+</option>
+<option  value="167">
+Icing (Aether)
+</option>
+<option  value="327">
+Jester (Aether)
+</option>
+<option  value="328">
+Lacquer (Aether)
+</option>
+<option  value="387">
+Larvae (Aether)
+</option>
+<option  value="402">
+Loam (Aether)
+</option>
+<option  value="329">
+Malachite (Aether)
+</option>
+<option  value="494">
+Marlin (Aether)
+</option>
+<option  value="160">
+Morph (Aether)
+</option>
+<option  value="151">
+Myrid (Aether)
+</option>
+<option  value="158">
+Noxtide (Aether)
+</option>
+<option  value="159">
+Paint (Aether)
+</option>
+<option  value="330">
+Paisley (Aether)
+</option>
+<option  value="165">
+Patchwork (Aether)
+</option>
+<option  value="331">
+Peregrine (Aether)
+</option>
+<option  value="152">
+Rosette (Aether)
+</option>
+<option  value="234">
+Saddle (Aether)
+</option>
+<option  value="332">
+Safari (Aether)
+</option>
+<option  value="153">
+Saturn (Aether)
+</option>
+<option  value="611">
+Silkspot (Aether)
+</option>
+<option  value="336">
+Sludge (Aether)
+</option>
+<option  value="161">
+Spinner (Aether)
+</option>
+<option  value="335">
+Spire (Aether)
+</option>
+<option  value="333">
+Striation (Aether)
+</option>
+<option  value="334">
+Stripes (Aether)
+</option>
+<option  value="162">
+Thread (Aether)
+</option>
+<option  value="284">
+Weaver (Aether)
+</option>
+</select>
+<select name="winggene-23" data-breeds="23" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="194">
+Arowana (Sandsurge)
+</option>
+<option  value="207">
+Bee (Sandsurge)
+</option>
+<option  value="217">
+Blaze (Sandsurge)
+</option>
+<option  value="191">
+Blend (Sandsurge)
+</option>
+<option  value="200">
+Breakup (Sandsurge)
+</option>
+<option  value="446">
+Butterfly (Sandsurge)
+</option>
+<option  value="440">
+Chess (Sandsurge)
+</option>
+<option  value="444">
+Daub (Sandsurge)
+</option>
+<option  value="206">
+Diamondback (Sandsurge)
+</option>
+<option  value="447">
+Eel (Sandsurge)
+</option>
+<option  value="196">
+Eye Spots (Sandsurge)
+</option>
+<option  value="399">
+Facet (Sandsurge)
+</option>
+<option  value="186">
+Fissure (Sandsurge)
+</option>
+<option  value="193">
+Flair (Sandsurge)
+</option>
+<option  value="443">
+Hawkmoth (Sandsurge)
+</option>
+<option  value="397">
+Hypnotic (Sandsurge)
+</option>
+<option  value="192">
+Jester (Sandsurge)
+</option>
+<option  value="442">
+Lacquer (Sandsurge)
+</option>
+<option  value="391">
+Larvae (Sandsurge)
+</option>
+<option  value="407">
+Loam (Sandsurge)
+</option>
+<option  value="449">
+Lode (Sandsurge)
+</option>
+<option  value="195">
+Malachite (Sandsurge)
+</option>
+<option  value="209">
+Marbled (Sandsurge)
+</option>
+<option  value="212">
+Marlin (Sandsurge)
+</option>
+<option  value="203">
+Morph (Sandsurge)
+</option>
+<option  value="188">
+Myrid (Sandsurge)
+</option>
+<option  value="199">
+Noxtide (Sandsurge)
+</option>
+<option  value="201">
+Paint (Sandsurge)
+</option>
+<option  value="394">
+Paisley (Sandsurge)
+</option>
+<option  value="448">
+Peregrine (Sandsurge)
+</option>
+<option  value="198">
+Rosette (Sandsurge)
+</option>
+<option  value="189">
+Saddle (Sandsurge)
+</option>
+<option  value="204">
+Safari (Sandsurge)
+</option>
+<option  value="197">
+Saturn (Sandsurge)
+</option>
+<option  value="190">
+Seraph (Sandsurge)
+</option>
+<option  value="612">
+Silkspot (Sandsurge)
+</option>
+<option  value="208">
+Sludge (Sandsurge)
+</option>
+<option  value="441">
+Spinner (Sandsurge)
+</option>
+<option  value="187">
+Spire (Sandsurge)
+</option>
+<option  value="210">
+Striation (Sandsurge)
+</option>
+<option  value="211">
+Stripes (Sandsurge)
+</option>
+<option  value="445">
+Tear (Sandsurge)
+</option>
+<option  value="202">
+Trail (Sandsurge)
+</option>
+<option  value="287">
+Weaver (Sandsurge)
+</option>
+</select>
+<select name="winggene-24" data-breeds="24" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="279">
+Affection (Auraboa)
+</option>
+<option  value="250">
+Alloy (Auraboa)
+</option>
+<option  value="242">
+Blend (Auraboa)
+</option>
+<option  value="252">
+Breakup (Auraboa)
+</option>
+<option  value="454">
+Chess (Auraboa)
+</option>
+<option  value="263">
+Constellation (Auraboa)
+</option>
+<option  value="257">
+Current (Auraboa)
+</option>
+<option  value="238">
+Daub (Auraboa)
+</option>
+<option  value="256">
+Diamondback (Auraboa)
+</option>
+<option  value="249">
+Edged (Auraboa)
+</option>
+<option  value="245">
+Flair (Auraboa)
+</option>
+<option  value="520">
+Hawkmoth (Auraboa)
+</option>
+<option  value="246">
+Hex (Auraboa)
+</option>
+<option  value="260">
+Hypnotic (Auraboa)
+</option>
+<option  value="247">
+Jester (Auraboa)
+</option>
+<option  value="261">
+Lacquer (Auraboa)
+</option>
+<option  value="241">
+Larvae (Auraboa)
+</option>
+<option  value="403">
+Loam (Auraboa)
+</option>
+<option  value="502">
+Lode (Auraboa)
+</option>
+<option  value="495">
+Marlin (Auraboa)
+</option>
+<option  value="255">
+Morph (Auraboa)
+</option>
+<option  value="240">
+Myrid (Auraboa)
+</option>
+<option  value="254">
+Paint (Auraboa)
+</option>
+<option  value="244">
+Paisley (Auraboa)
+</option>
+<option  value="243">
+Peregrine (Auraboa)
+</option>
+<option  value="251">
+Riopa (Auraboa)
+</option>
+<option  value="248">
+Rosette (Auraboa)
+</option>
+<option  value="239">
+Saddle (Auraboa)
+</option>
+<option  value="566">
+Saturn (Auraboa)
+</option>
+<option  value="504">
+Seraph (Auraboa)
+</option>
+<option  value="613">
+Silkspot (Auraboa)
+</option>
+<option  value="503">
+Sludge (Auraboa)
+</option>
+<option  value="258">
+Striation (Auraboa)
+</option>
+<option  value="259">
+Stripes (Auraboa)
+</option>
+<option  value="506">
+Tear (Auraboa)
+</option>
+<option  value="501">
+Thread (Auraboa)
+</option>
+<option  value="253">
+Weaver (Auraboa)
+</option>
+<option  value="262">
+Woven (Auraboa)
+</option>
+</select>
+<select name="winggene-25" data-breeds="25" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="553">
+Alloy (Dusthide)
+</option>
+<option  value="545">
+Arowana (Dusthide)
+</option>
+<option  value="310">
+Bee (Dusthide)
+</option>
+<option  value="295">
+Blaze (Dusthide)
+</option>
+<option  value="296">
+Blend (Dusthide)
+</option>
+<option  value="343">
+Breakup (Dusthide)
+</option>
+<option  value="304">
+Butterfly (Dusthide)
+</option>
+<option  value="293">
+Chess (Dusthide)
+</option>
+<option  value="549">
+Choir (Dusthide)
+</option>
+<option  value="205">
+Coil (Dusthide)
+</option>
+<option  value="312">
+Current (Dusthide)
+</option>
+<option  value="292">
+Daub (Dusthide)
+</option>
+<option  value="557">
+Diamondback (Dusthide)
+</option>
+<option  value="302">
+Edged (Dusthide)
+</option>
+<option  value="311">
+Eel (Dusthide)
+</option>
+<option  value="547">
+Facet (Dusthide)
+</option>
+<option  value="298">
+Fissure (Dusthide)
+</option>
+<option  value="561">
+Foam (Dusthide)
+</option>
+<option  value="294">
+Freckle (Dusthide)
+</option>
+<option  value="522">
+Hawkmoth (Dusthide)
+</option>
+<option  value="297">
+Hex (Dusthide)
+</option>
+<option  value="562">
+Hypnotic (Dusthide)
+</option>
+<option  value="299">
+Jester (Dusthide)
+</option>
+<option  value="316">
+Lacquer (Dusthide)
+</option>
+<option  value="389">
+Larvae (Dusthide)
+</option>
+<option  value="405">
+Loam (Dusthide)
+</option>
+<option  value="309">
+Lode (Dusthide)
+</option>
+<option  value="306">
+Loop (Dusthide)
+</option>
+<option  value="546">
+Malachite (Dusthide)
+</option>
+<option  value="559">
+Marbled (Dusthide)
+</option>
+<option  value="313">
+Marlin (Dusthide)
+</option>
+<option  value="556">
+Morph (Dusthide)
+</option>
+<option  value="552">
+Mottle (Dusthide)
+</option>
+<option  value="305">
+Paint (Dusthide)
+</option>
+<option  value="548">
+Paisley (Dusthide)
+</option>
+<option  value="317">
+Parade (Dusthide)
+</option>
+<option  value="301">
+Peregrine (Dusthide)
+</option>
+<option  value="550">
+Rosette (Dusthide)
+</option>
+<option  value="314">
+Safari (Dusthide)
+</option>
+<option  value="554">
+Sarcophagus (Dusthide)
+</option>
+<option  value="300">
+Saturn (Dusthide)
+</option>
+<option  value="340">
+Seraph (Dusthide)
+</option>
+<option  value="551">
+Silkspot (Dusthide)
+</option>
+<option  value="558">
+Sludge (Dusthide)
+</option>
+<option  value="315">
+Spinner (Dusthide)
+</option>
+<option  value="307">
+Spire (Dusthide)
+</option>
+<option  value="560">
+Striation (Dusthide)
+</option>
+<option  value="507">
+Tear (Dusthide)
+</option>
+<option  value="555">
+Toxin (Dusthide)
+</option>
+<option  value="308">
+Trail (Dusthide)
+</option>
+<option  value="303">
+Weaver (Dusthide)
+</option>
+</select>
+<select name="winggene-26" data-breeds="26" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="617">
+Alloy (Everlux)
+</option>
+<option  value="345">
+Arowana (Everlux)
+</option>
+<option  value="347">
+Blend (Everlux)
+</option>
+<option  value="359">
+Butterfly (Everlux)
+</option>
+<option  value="346">
+Choir (Everlux)
+</option>
+<option  value="371">
+Coil (Everlux)
+</option>
+<option  value="372">
+Constellation (Everlux)
+</option>
+<option  value="378">
+Crown (Everlux)
+</option>
+<option  value="366">
+Current (Everlux)
+</option>
+<option  value="348">
+Daub (Everlux)
+</option>
+<option  value="616">
+Diamondback (Everlux)
+</option>
+<option  value="355">
+Edged (Everlux)
+</option>
+<option  value="349">
+Facet (Everlux)
+</option>
+<option  value="350">
+Flair (Everlux)
+</option>
+<option  value="373">
+Foam (Everlux)
+</option>
+<option  value="369">
+Hawkmoth (Everlux)
+</option>
+<option  value="376">
+Lacquer (Everlux)
+</option>
+<option  value="351">
+Larvae (Everlux)
+</option>
+<option  value="410">
+Loam (Everlux)
+</option>
+<option  value="360">
+Lode (Everlux)
+</option>
+<option  value="352">
+Malachite (Everlux)
+</option>
+<option  value="497">
+Marlin (Everlux)
+</option>
+<option  value="362">
+Morph (Everlux)
+</option>
+<option  value="356">
+Mottle (Everlux)
+</option>
+<option  value="357">
+Noxtide (Everlux)
+</option>
+<option  value="361">
+Paint (Everlux)
+</option>
+<option  value="618">
+Peregrine (Everlux)
+</option>
+<option  value="510">
+Rosette (Everlux)
+</option>
+<option  value="615">
+Saddle (Everlux)
+</option>
+<option  value="363">
+Sarcophagus (Everlux)
+</option>
+<option  value="358">
+Saturn (Everlux)
+</option>
+<option  value="353">
+Seraph (Everlux)
+</option>
+<option  value="354">
+Silkspot (Everlux)
+</option>
+<option  value="370">
+Sludge (Everlux)
+</option>
+<option  value="367">
+Spinner (Everlux)
+</option>
+<option  value="374">
+Stripes (Everlux)
+</option>
+<option  value="364">
+Swallowtail (Everlux)
+</option>
+<option  value="508">
+Tear (Everlux)
+</option>
+<option  value="375">
+Toxin (Everlux)
+</option>
+<option  value="368">
+Trail (Everlux)
+</option>
+</select>
+<select name="winggene-27" data-breeds="27" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="429">
+Alloy (Cirrus)
+</option>
+<option  value="433">
+Bee (Cirrus)
+</option>
+<option  value="421">
+Blaze (Cirrus)
+</option>
+<option  value="422">
+Blend (Cirrus)
+</option>
+<option  value="418">
+Carousel (Cirrus)
+</option>
+<option  value="420">
+Choir (Cirrus)
+</option>
+<option  value="432">
+Current (Cirrus)
+</option>
+<option  value="417">
+Daub (Cirrus)
+</option>
+<option  value="426">
+Dye (Cirrus)
+</option>
+<option  value="423">
+Flair (Cirrus)
+</option>
+<option  value="434">
+Hypnotic (Cirrus)
+</option>
+<option  value="427">
+Jester (Cirrus)
+</option>
+<option  value="435">
+Lacquer (Cirrus)
+</option>
+<option  value="438">
+Loam (Cirrus)
+</option>
+<option  value="416">
+Loop (Cirrus)
+</option>
+<option  value="496">
+Marlin (Cirrus)
+</option>
+<option  value="430">
+Morph (Cirrus)
+</option>
+<option  value="424">
+Mottle (Cirrus)
+</option>
+<option  value="428">
+Paint (Cirrus)
+</option>
+<option  value="439">
+Roan (Cirrus)
+</option>
+<option  value="415">
+Safari (Cirrus)
+</option>
+<option  value="419">
+Seraph (Cirrus)
+</option>
+<option  value="414">
+Silkspot (Cirrus)
+</option>
+<option  value="437">
+Spinner (Cirrus)
+</option>
+<option  value="436">
+Stripes (Cirrus)
+</option>
+<option  value="431">
+Tear (Cirrus)
+</option>
+<option  value="425">
+Weaver (Cirrus)
+</option>
+</select>
+<select name="winggene-28" data-breeds="28" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="533">
+Alloy (Vigil)
+</option>
+<option  value="511">
+Arowana (Vigil)
+</option>
+<option  value="525">
+Blaze (Vigil)
+</option>
+<option  value="529">
+Blend (Vigil)
+</option>
+<option  value="515">
+Chess (Vigil)
+</option>
+<option  value="531">
+Clouded (Vigil)
+</option>
+<option  value="516">
+Coil (Vigil)
+</option>
+<option  value="540">
+Current (Vigil)
+</option>
+<option  value="512">
+Daub (Vigil)
+</option>
+<option  value="536">
+Eel (Vigil)
+</option>
+<option  value="513">
+Eye Spots (Vigil)
+</option>
+<option  value="527">
+Hatch (Vigil)
+</option>
+<option  value="542">
+Hypnotic (Vigil)
+</option>
+<option  value="544">
+Lacquer (Vigil)
+</option>
+<option  value="514">
+Larvae (Vigil)
+</option>
+<option  value="539">
+Marbled (Vigil)
+</option>
+<option  value="537">
+Marlin (Vigil)
+</option>
+<option  value="532">
+Mottle (Vigil)
+</option>
+<option  value="534">
+Oxidize (Vigil)
+</option>
+<option  value="535">
+Paint (Vigil)
+</option>
+<option  value="530">
+Rosette (Vigil)
+</option>
+<option  value="526">
+Silkspot (Vigil)
+</option>
+<option  value="538">
+Spinner (Vigil)
+</option>
+<option  value="543">
+Spire (Vigil)
+</option>
+<option  value="541">
+Striation (Vigil)
+</option>
+<option  value="528">
+Warp (Vigil)
+</option>
+</select>
+<select name="winggene-29" data-breeds="29" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="458">
+Arowana (Thorntail)
+</option>
+<option  value="467">
+Blaze (Thorntail)
+</option>
+<option  value="469">
+Blend (Thorntail)
+</option>
+<option  value="475">
+Butterfly (Thorntail)
+</option>
+<option  value="489">
+Chalice (Thorntail)
+</option>
+<option  value="466">
+Choir (Thorntail)
+</option>
+<option  value="463">
+Croc (Thorntail)
+</option>
+<option  value="481">
+Current (Thorntail)
+</option>
+<option  value="460">
+Daub (Thorntail)
+</option>
+<option  value="480">
+Diamondback (Thorntail)
+</option>
+<option  value="491">
+Drip (Thorntail)
+</option>
+<option  value="471">
+Dye (Thorntail)
+</option>
+<option  value="486">
+Foam (Thorntail)
+</option>
+<option  value="488">
+Hypnotic (Thorntail)
+</option>
+<option  value="487">
+Lacquer (Thorntail)
+</option>
+<option  value="484">
+Loam (Thorntail)
+</option>
+<option  value="457">
+Loop (Thorntail)
+</option>
+<option  value="461">
+Lumen (Thorntail)
+</option>
+<option  value="482">
+Marlin (Thorntail)
+</option>
+<option  value="478">
+Morph (Thorntail)
+</option>
+<option  value="473">
+Mottle (Thorntail)
+</option>
+<option  value="477">
+Paint (Thorntail)
+</option>
+<option  value="470">
+Paisley (Thorntail)
+</option>
+<option  value="472">
+Rosette (Thorntail)
+</option>
+<option  value="462">
+Saddle (Thorntail)
+</option>
+<option  value="476">
+Sarcophagus (Thorntail)
+</option>
+<option  value="465">
+Seraph (Thorntail)
+</option>
+<option  value="490">
+Signal (Thorntail)
+</option>
+<option  value="468">
+Silkspot (Thorntail)
+</option>
+<option  value="483">
+Spinner (Thorntail)
+</option>
+<option  value="485">
+Striation (Thorntail)
+</option>
+<option  value="464">
+Sugarplum (Thorntail)
+</option>
+<option  value="479">
+Tear (Thorntail)
+</option>
+<option  value="459">
+Warp (Thorntail)
+</option>
+<option  value="474">
+Weaver (Thorntail)
+</option>
+</select>
+<select name="winggene-30" data-breeds="30" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="608">
+Alloy (Chorus)
+</option>
+<option  value="585">
+Bee (Chorus)
+</option>
+<option  value="574">
+Blaze (Chorus)
+</option>
+<option  value="586">
+Breakup (Chorus)
+</option>
+<option  value="596">
+Butterfly (Chorus)
+</option>
+<option  value="568">
+Celebration (Chorus)
+</option>
+<option  value="571">
+Chess (Chorus)
+</option>
+<option  value="575">
+Coil (Chorus)
+</option>
+<option  value="599">
+Diamondback (Chorus)
+</option>
+<option  value="597">
+Edged (Chorus)
+</option>
+<option  value="590">
+Facet (Chorus)
+</option>
+<option  value="591">
+Fissure (Chorus)
+</option>
+<option  value="589">
+Flair (Chorus)
+</option>
+<option  value="607">
+Flick (Chorus)
+</option>
+<option  value="604">
+Foam (Chorus)
+</option>
+<option  value="578">
+Hatch (Chorus)
+</option>
+<option  value="602">
+Hawkmoth (Chorus)
+</option>
+<option  value="592">
+Jester (Chorus)
+</option>
+<option  value="569">
+Kylix (Chorus)
+</option>
+<option  value="605">
+Lacquer (Chorus)
+</option>
+<option  value="570">
+Larvae (Chorus)
+</option>
+<option  value="601">
+Loam (Chorus)
+</option>
+<option  value="582">
+Lode (Chorus)
+</option>
+<option  value="577">
+Loop (Chorus)
+</option>
+<option  value="573">
+Malachite (Chorus)
+</option>
+<option  value="603">
+Marbled (Chorus)
+</option>
+<option  value="583">
+Marlin (Chorus)
+</option>
+<option  value="593">
+Mottle (Chorus)
+</option>
+<option  value="595">
+Myrid (Chorus)
+</option>
+<option  value="598">
+Paint (Chorus)
+</option>
+<option  value="567">
+Rex (Chorus)
+</option>
+<option  value="572">
+Saddle (Chorus)
+</option>
+<option  value="588">
+Seraph (Chorus)
+</option>
+<option  value="600">
+Spinner (Chorus)
+</option>
+<option  value="579">
+Spire (Chorus)
+</option>
+<option  value="606">
+Striation (Chorus)
+</option>
+<option  value="587">
+Sugarplum (Chorus)
+</option>
+<option  value="594">
+Swallowtail (Chorus)
+</option>
+<option  value="580">
+Tear (Chorus)
+</option>
+<option  value="584">
+Thread (Chorus)
+</option>
+<option  value="576">
+Warp (Chorus)
+</option>
+<option  value="581">
+Weaver (Chorus)
+</option>
+</select>
+
+<select name="winggene" data-breeds="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16">
+<option  value="0">
+Basic
+</option>
+<option  value="411">
+Affection
+</option>
+<option  value="17">
+Alloy
+</option>
+<option  value="20">
+Bee
+</option>
+<option  value="213">
+Blaze
+</option>
+<option  value="42">
+Blend
+</option>
+<option  value="58">
+Breakup
+</option>
+<option  value="13">
+Butterfly
+</option>
+<option  value="412">
+Chess
+</option>
+<option  value="337">
+Choir
+</option>
+<option  value="40">
+Clouded
+</option>
+<option  value="25">
+Constellation
+</option>
+<option  value="6">
+Current
+</option>
+<option  value="7">
+Daub
+</option>
+<option  value="26">
+Edged
+</option>
+<option  value="84">
+Eel
+</option>
+<option  value="3">
+Eye Spots
+</option>
+<option  value="8">
+Facet
+</option>
+<option  value="88">
+Fissure
+</option>
+<option  value="82">
+Flair
+</option>
+<option  value="113">
+Foam
+</option>
+<option  value="4">
+Freckle
+</option>
+<option  value="517">
+Hawkmoth
+</option>
+<option  value="14">
+Hex
+</option>
+<option  value="9">
+Hypnotic
+</option>
+<option  value="170">
+Jester
+</option>
+<option  value="450">
+Lacquer
+</option>
+<option  value="609">
+Larvae
+</option>
+<option  value="400">
+Loam
+</option>
+<option  value="318">
+Lode
+</option>
+<option  value="237">
+Malachite
+</option>
+<option  value="57">
+Marbled
+</option>
+<option  value="492">
+Marlin
+</option>
+<option  value="23">
+Morph
+</option>
+<option  value="110">
+Myrid
+</option>
+<option  value="24">
+Noxtide
+</option>
+<option  value="10">
+Paint
+</option>
+<option  value="136">
+Paisley
+</option>
+<option  value="59">
+Patchwork
+</option>
+<option  value="11">
+Peregrine
+</option>
+<option  value="19">
+Rosette
+</option>
+<option  value="232">
+Saddle
+</option>
+<option  value="18">
+Safari
+</option>
+<option  value="87">
+Sarcophagus
+</option>
+<option  value="15">
+Saturn
+</option>
+<option  value="5">
+Seraph
+</option>
+<option  value="1">
+Shimmer
+</option>
+<option  value="610">
+Silkspot
+</option>
+<option  value="41">
+Sludge
+</option>
+<option  value="16">
+Spinner
+</option>
+<option  value="21">
+Striation
+</option>
+<option  value="2">
+Stripes
+</option>
+<option  value="505">
+Tear
+</option>
+<option  value="12">
+Toxin
+</option>
+<option  value="22">
+Trail
+</option>
+<option  value="283">
+Weaver
+</option>
+</select>

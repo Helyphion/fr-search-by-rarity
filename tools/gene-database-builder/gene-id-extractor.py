@@ -55,94 +55,68 @@ def cleanUpInputFile(path):
     cleanedFile = ""
 
     for line in fileContents:
-        if 'value="0"' not in line:
-            if "selected" in line:
-                cleanedFile += line.strip().replace('selected="selected" ', '') + "\n"
-            else:
-                cleanedFile += line.strip() + "\n"
+        if "selected" in line:
+            cleanedFile += line.strip().replace('selected="selected" ', '') + "\n"
+        else:
+            cleanedFile += line.strip() + "\n"
     
     with open(path, "w") as file:
         file.write(cleanedFile[:-1])
 
 
-def addModernGeneIDs(slot, geneList):
+def addGeneIDs(slot, geneList):
     rar = 0
-    for x in geneList:
-        # extracts the gene name and ID from the line of HTML
-        geneID = int(x.split('"')[1])
-        # the [:-8] trims "</option" bit from extracted name
-        geneName = x.lower().split('>')[1][:-8]
+    geneBreed = geneName = geneId = ""
 
-        # cycles through rarities to find the entry of the given gene
-        for y in range(4):
-            if geneName in outputDict[slot][rarities[rar]]:
-                outputDict[slot][rarities[rar]][geneName] = {"modern": geneID}
-                break
-            elif rar < 3:
-                rar += 1
-            # notifies if a gene from the html input file couldn't be matched to any rarity
+    for line in geneList:
+        # this annoys me but I couldn't find a more concise way..
+        if line and all(x not in line for x in ("</", "<select", "Basic")):
+            
+            if line[0] == "<":
+                # extracts just the ID from longer HTML string
+                geneId = int(line.split('"')[1])
             else:
-                print(f'{slot} gene "{geneName}" (modern) could not be assigned to a rarity. did you add it to all-genes-rarities.txt?')
-        rar = 0
+                geneName = line.split("(")[0].strip().lower()
+                try:
+                    geneBreed = line.split("(")[1][:-1].lower()  # :-1 for trimming off the ) at the end
+                except:
+                    geneBreed = "modern"  # if there's no second part, just sets modern
 
 
-# trims whitespace, removes Basic, removes "selected" tag before further processing
-cleanUpInputFile("raw-data/modern-prims-html.txt")
-cleanUpInputFile("raw-data/modern-secs-html.txt")
-cleanUpInputFile("raw-data/modern-terts-html.txt")
+            if geneBreed and geneName and geneId:
+                # cycles through rarities to find the entry of the given gene
+                for y in range(4):
+                    if geneName in outputDict[slot][rarities[rar]]:
+                        outputDict[slot][rarities[rar]][geneName][geneBreed] = geneId   # I just pray that I never have to touch this again
+                        break
+                    elif rar < 3:
+                        rar += 1
+                    # notifies if a gene from the html input file couldn't be matched to any rarity
+                    else:
+                        print(f'{slot} gene "{geneName}" ({geneBreed}) could not be assigned to a rarity. did you add it to all-genes-rarities.txt?')
 
-with open("raw-data/modern-prims-html.txt", "r") as file:
-    modernPrims = file.read().splitlines()
-with open("raw-data/modern-secs-html.txt", "r") as file:
-    modernSecs = file.read().splitlines()
-with open("raw-data/modern-terts-html.txt", "r") as file:
-    modernTerts = file.read().splitlines()
-
-addModernGeneIDs("primary", modernPrims)
-addModernGeneIDs("secondary", modernSecs)
-addModernGeneIDs("tertiary", modernTerts)
-
-# ...oof so jank </3
-
-# same thing but modified for ancients (to distinguish by breeds):
-def addAncientGeneIDs(slot, geneList):
-    rar = 0
-    for x in geneList:
-        # extracts the gene name and ID from the line of HTML
-        geneID = int(x.split('"')[1])
-        # this looks so fuckass but I swear it makes sense (it splits the line at spaces to separate info, then trims some characters off the ends to get just the name)
-        # the one for geneName now splits differently because fuckin "Eye Spots" has a space in its name so it wasn't getting parsed correctly..
-        geneName = x.lower().split('>')[1].split(' (')[0]
-        geneBreed = x.lower().split('(')[1][:-10]
-
-        # cycles through rarities to find the entry of the given gene, appends an entry for the given ancient breed
-        for y in range(4):
-            if geneName in outputDict[slot][rarities[rar]]:
-                outputDict[slot][rarities[rar]][geneName][geneBreed] = geneID
-                break
-            elif rar < 3:
-                rar += 1
-            # notifies if a gene from the html input file couldn't be matched to any rarity
-            else:
-                print(f'{slot} gene "{geneName}" ({geneBreed}) could not be assigned to a rarity. did you add it to all-genes-rarities.txt?')
-        rar = 0
+                rar = 0
+                geneBreed = geneName = geneId = ""
 
 
 # trims whitespace, removes "selected" tag before further processing
-cleanUpInputFile("raw-data/ancient-prims-html.txt")
-cleanUpInputFile("raw-data/ancient-secs-html.txt")
-cleanUpInputFile("raw-data/ancient-terts-html.txt")
+cleanUpInputFile("raw-data/prims-html.txt")
+cleanUpInputFile("raw-data/secs-html.txt")
+cleanUpInputFile("raw-data/terts-html.txt")
 
-with open("raw-data/ancient-prims-html.txt", "r") as file:
-    ancientPrims = file.read().splitlines()
-with open("raw-data/ancient-secs-html.txt", "r") as file:
-    ancientSecs = file.read().splitlines()
-with open("raw-data/ancient-terts-html.txt", "r") as file:
-    ancientTerts = file.read().splitlines()
+with open("raw-data/prims-html.txt", "r") as file:
+    primsHtml = file.read().splitlines()
+with open("raw-data/secs-html.txt", "r") as file:
+    secsHtml = file.read().splitlines()
+with open("raw-data/terts-html.txt", "r") as file:
+    tertsHtml = file.read().splitlines()
 
-addAncientGeneIDs("primary", ancientPrims)
-addAncientGeneIDs("secondary", ancientSecs)
-addAncientGeneIDs("tertiary", ancientTerts)
+addGeneIDs("primary", primsHtml)
+addGeneIDs("secondary", secsHtml)
+addGeneIDs("tertiary", tertsHtml)
+
+# ...oof so jank </3
+
 
 jsonOutput = json.dumps(outputDict, indent=4)
 

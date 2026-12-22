@@ -1,0 +1,1926 @@
+<select name="bodygene-17" data-breeds="17" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="34">
+Bar (Gaoler)
+</option>
+<option  value="171">
+Boa (Gaoler)
+</option>
+<option  value="289">
+Boulder (Gaoler)
+</option>
+<option  value="391">
+Caterpillar (Gaoler)
+</option>
+<option  value="378">
+Checkers (Gaoler)
+</option>
+<option  value="216">
+Cinder (Gaoler)
+</option>
+<option  value="77">
+Clown (Gaoler)
+</option>
+<option  value="37">
+Crystal (Gaoler)
+</option>
+<option  value="86">
+Fade (Gaoler)
+</option>
+<option  value="30">
+Falcon (Gaoler)
+</option>
+<option  value="111">
+Flaunt (Gaoler)
+</option>
+<option  value="27">
+Giraffe (Gaoler)
+</option>
+<option  value="379">
+Harlequin (Gaoler)
+</option>
+<option  value="33">
+Jaguar (Gaoler)
+</option>
+<option  value="564">
+Jupiter (Gaoler)
+</option>
+<option  value="73">
+Laced (Gaoler)
+</option>
+<option  value="173">
+Leopard (Gaoler)
+</option>
+<option  value="380">
+Lionfish (Gaoler)
+</option>
+<option  value="38">
+Mosaic (Gaoler)
+</option>
+<option  value="286">
+Orb (Gaoler)
+</option>
+<option  value="39">
+Phantom (Gaoler)
+</option>
+<option  value="31">
+Piebald (Gaoler)
+</option>
+<option  value="32">
+Pinstripe (Gaoler)
+</option>
+<option  value="174">
+Poison (Gaoler)
+</option>
+<option  value="175">
+Ribbon (Gaoler)
+</option>
+<option  value="78">
+Ripple (Gaoler)
+</option>
+<option  value="498">
+Sailfish (Gaoler)
+</option>
+<option  value="176">
+Savanna (Gaoler)
+</option>
+<option  value="29">
+Shaggy (Gaoler)
+</option>
+<option  value="177">
+Skink (Gaoler)
+</option>
+<option  value="178">
+Slime (Gaoler)
+</option>
+<option  value="406">
+Soil (Gaoler)
+</option>
+<option  value="523">
+Sphinxmoth (Gaoler)
+</option>
+<option  value="180">
+Stitched (Gaoler)
+</option>
+<option  value="179">
+Swirl (Gaoler)
+</option>
+<option  value="35">
+Tapir (Gaoler)
+</option>
+<option  value="172">
+Tide (Gaoler)
+</option>
+<option  value="36">
+Tiger (Gaoler)
+</option>
+<option  value="381">
+Varnish (Gaoler)
+</option>
+<option  value="396">
+Vipera (Gaoler)
+</option>
+<option  value="28">
+Wasp (Gaoler)
+</option>
+</select>
+<select name="bodygene-18" data-breeds="18" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="181">
+Bar (Banescale)
+</option>
+<option  value="235">
+Boa (Banescale)
+</option>
+<option  value="291">
+Boulder (Banescale)
+</option>
+<option  value="55">
+Candycane (Banescale)
+</option>
+<option  value="388">
+Caterpillar (Banescale)
+</option>
+<option  value="454">
+Checkers (Banescale)
+</option>
+<option  value="43">
+Cherub (Banescale)
+</option>
+<option  value="54">
+Chevron (Banescale)
+</option>
+<option  value="215">
+Cinder (Banescale)
+</option>
+<option  value="75">
+Clown (Banescale)
+</option>
+<option  value="182">
+Crystal (Banescale)
+</option>
+<option  value="85">
+Fade (Banescale)
+</option>
+<option  value="80">
+Falcon (Banescale)
+</option>
+<option  value="137">
+Fern (Banescale)
+</option>
+<option  value="81">
+Giraffe (Banescale)
+</option>
+<option  value="44">
+Jaguar (Banescale)
+</option>
+<option  value="563">
+Jupiter (Banescale)
+</option>
+<option  value="48">
+Laced (Banescale)
+</option>
+<option  value="109">
+Leopard (Banescale)
+</option>
+<option  value="47">
+Marble (Banescale)
+</option>
+<option  value="49">
+Metallic (Banescale)
+</option>
+<option  value="342">
+Mosaic (Banescale)
+</option>
+<option  value="287">
+Orb (Banescale)
+</option>
+<option  value="51">
+Petals (Banescale)
+</option>
+<option  value="185">
+Pharaoh (Banescale)
+</option>
+<option  value="45">
+Pinstripe (Banescale)
+</option>
+<option  value="53">
+Poison (Banescale)
+</option>
+<option  value="56">
+Ragged (Banescale)
+</option>
+<option  value="183">
+Ribbon (Banescale)
+</option>
+<option  value="79">
+Ripple (Banescale)
+</option>
+<option  value="50">
+Savanna (Banescale)
+</option>
+<option  value="52">
+Skink (Banescale)
+</option>
+<option  value="404">
+Soil (Banescale)
+</option>
+<option  value="147">
+Speckle (Banescale)
+</option>
+<option  value="521">
+Sphinxmoth (Banescale)
+</option>
+<option  value="74">
+Tapir (Banescale)
+</option>
+<option  value="184">
+Tide (Banescale)
+</option>
+<option  value="46">
+Tiger (Banescale)
+</option>
+<option  value="452">
+Varnish (Banescale)
+</option>
+<option  value="395">
+Vipera (Banescale)
+</option>
+</select>
+<select name="bodygene-19" data-breeds="19" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="70">
+Arc (Veilspun)
+</option>
+<option  value="145">
+Bar (Veilspun)
+</option>
+<option  value="236">
+Boa (Veilspun)
+</option>
+<option  value="290">
+Boulder (Veilspun)
+</option>
+<option  value="69">
+Bright (Veilspun)
+</option>
+<option  value="385">
+Caterpillar (Veilspun)
+</option>
+<option  value="456">
+Checkers (Veilspun)
+</option>
+<option  value="339">
+Cherub (Veilspun)
+</option>
+<option  value="338">
+Chord (Veilspun)
+</option>
+<option  value="219">
+Cinder (Veilspun)
+</option>
+<option  value="76">
+Clown (Veilspun)
+</option>
+<option  value="146">
+Crystal (Veilspun)
+</option>
+<option  value="60">
+Fade (Veilspun)
+</option>
+<option  value="139">
+Falcon (Veilspun)
+</option>
+<option  value="138">
+Fern (Veilspun)
+</option>
+<option  value="83">
+Giraffe (Veilspun)
+</option>
+<option  value="382">
+Ground (Veilspun)
+</option>
+<option  value="376">
+Jaguar (Veilspun)
+</option>
+<option  value="64">
+Jupiter (Veilspun)
+</option>
+<option  value="61">
+Laced (Veilspun)
+</option>
+<option  value="142">
+Leopard (Veilspun)
+</option>
+<option  value="344">
+Mosaic (Veilspun)
+</option>
+<option  value="285">
+Orb (Veilspun)
+</option>
+<option  value="143">
+Petals (Veilspun)
+</option>
+<option  value="383">
+Pharaoh (Veilspun)
+</option>
+<option  value="140">
+Poison (Veilspun)
+</option>
+<option  value="508">
+Ragged (Veilspun)
+</option>
+<option  value="500">
+Sailfish (Veilspun)
+</option>
+<option  value="71">
+Shell (Veilspun)
+</option>
+<option  value="67">
+Skink (Veilspun)
+</option>
+<option  value="141">
+Slime (Veilspun)
+</option>
+<option  value="409">
+Soil (Veilspun)
+</option>
+<option  value="144">
+Speckle (Veilspun)
+</option>
+<option  value="72">
+Sphinxmoth (Veilspun)
+</option>
+<option  value="65">
+Starmap (Veilspun)
+</option>
+<option  value="66">
+Stitched (Veilspun)
+</option>
+<option  value="62">
+Tapir (Veilspun)
+</option>
+<option  value="453">
+Varnish (Veilspun)
+</option>
+<option  value="63">
+Vipera (Veilspun)
+</option>
+<option  value="68">
+Wasp (Veilspun)
+</option>
+<option  value="384">
+Wrought (Veilspun)
+</option>
+</select>
+<select name="bodygene-20" data-breeds="20" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="89">
+Bar (Aberration)
+</option>
+<option  value="233">
+Boa (Aberration)
+</option>
+<option  value="220">
+Boulder (Aberration)
+</option>
+<option  value="386">
+Caterpillar (Aberration)
+</option>
+<option  value="413">
+Checkers (Aberration)
+</option>
+<option  value="221">
+Cherub (Aberration)
+</option>
+<option  value="214">
+Cinder (Aberration)
+</option>
+<option  value="222">
+Clown (Aberration)
+</option>
+<option  value="91">
+Crystal (Aberration)
+</option>
+<option  value="93">
+Diamond (Aberration)
+</option>
+<option  value="90">
+Fade (Aberration)
+</option>
+<option  value="92">
+Falcon (Aberration)
+</option>
+<option  value="223">
+Fern (Aberration)
+</option>
+<option  value="112">
+Flaunt (Aberration)
+</option>
+<option  value="94">
+Giraffe (Aberration)
+</option>
+<option  value="97">
+Ground (Aberration)
+</option>
+<option  value="224">
+Harlequin (Aberration)
+</option>
+<option  value="99">
+Jaguar (Aberration)
+</option>
+<option  value="566">
+Jupiter (Aberration)
+</option>
+<option  value="225">
+Leopard (Aberration)
+</option>
+<option  value="100">
+Lionfish (Aberration)
+</option>
+<option  value="341">
+Mosaic (Aberration)
+</option>
+<option  value="102">
+Orb (Aberration)
+</option>
+<option  value="101">
+Pharaoh (Aberration)
+</option>
+<option  value="226">
+Pinstripe (Aberration)
+</option>
+<option  value="227">
+Poison (Aberration)
+</option>
+<option  value="105">
+Ribbon (Aberration)
+</option>
+<option  value="228">
+Ripple (Aberration)
+</option>
+<option  value="493">
+Sailfish (Aberration)
+</option>
+<option  value="103">
+Savanna (Aberration)
+</option>
+<option  value="229">
+Skink (Aberration)
+</option>
+<option  value="106">
+Slime (Aberration)
+</option>
+<option  value="401">
+Soil (Aberration)
+</option>
+<option  value="98">
+Speckle (Aberration)
+</option>
+<option  value="518">
+Sphinxmoth (Aberration)
+</option>
+<option  value="230">
+Starmap (Aberration)
+</option>
+<option  value="107">
+Stitched (Aberration)
+</option>
+<option  value="104">
+Swirl (Aberration)
+</option>
+<option  value="95">
+Tapir (Aberration)
+</option>
+<option  value="231">
+Tide (Aberration)
+</option>
+<option  value="451">
+Varnish (Aberration)
+</option>
+<option  value="96">
+Vipera (Aberration)
+</option>
+<option  value="108">
+Wasp (Aberration)
+</option>
+</select>
+<select name="bodygene-21" data-breeds="21" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="117">
+Bar (Undertide)
+</option>
+<option  value="128">
+Boa (Undertide)
+</option>
+<option  value="135">
+Boulder (Undertide)
+</option>
+<option  value="390">
+Caterpillar (Undertide)
+</option>
+<option  value="127">
+Checkers (Undertide)
+</option>
+<option  value="119">
+Cherub (Undertide)
+</option>
+<option  value="264">
+Chrysocolla (Undertide)
+</option>
+<option  value="218">
+Cinder (Undertide)
+</option>
+<option  value="265">
+Clown (Undertide)
+</option>
+<option  value="613">
+Criculaworm (Undertide)
+</option>
+<option  value="118">
+Crystal (Undertide)
+</option>
+<option  value="115">
+Fade (Undertide)
+</option>
+<option  value="122">
+Falcon (Undertide)
+</option>
+<option  value="266">
+Fern (Undertide)
+</option>
+<option  value="267">
+Flaunt (Undertide)
+</option>
+<option  value="123">
+Giraffe (Undertide)
+</option>
+<option  value="268">
+Ground (Undertide)
+</option>
+<option  value="280">
+Harlequin (Undertide)
+</option>
+<option  value="269">
+Jaguar (Undertide)
+</option>
+<option  value="270">
+Jupiter (Undertide)
+</option>
+<option  value="126">
+Lionfish (Undertide)
+</option>
+<option  value="278">
+Metallic (Undertide)
+</option>
+<option  value="133">
+Octopus (Undertide)
+</option>
+<option  value="271">
+Orb (Undertide)
+</option>
+<option  value="281">
+Petals (Undertide)
+</option>
+<option  value="120">
+Pharaoh (Undertide)
+</option>
+<option  value="272">
+Piebald (Undertide)
+</option>
+<option  value="121">
+Pinstripe (Undertide)
+</option>
+<option  value="131">
+Poison (Undertide)
+</option>
+<option  value="124">
+Ribbon (Undertide)
+</option>
+<option  value="130">
+Ripple (Undertide)
+</option>
+<option  value="499">
+Sailfish (Undertide)
+</option>
+<option  value="129">
+Savanna (Undertide)
+</option>
+<option  value="408">
+Soil (Undertide)
+</option>
+<option  value="132">
+Speckle (Undertide)
+</option>
+<option  value="524">
+Sphinxmoth (Undertide)
+</option>
+<option  value="273">
+Starmap (Undertide)
+</option>
+<option  value="282">
+Stitched (Undertide)
+</option>
+<option  value="134">
+Swirl (Undertide)
+</option>
+<option  value="274">
+Tapir (Undertide)
+</option>
+<option  value="113">
+Tide (Undertide)
+</option>
+<option  value="275">
+Tiger (Undertide)
+</option>
+<option  value="276">
+Varnish (Undertide)
+</option>
+<option  value="398">
+Vipera (Undertide)
+</option>
+<option  value="125">
+Wasp (Undertide)
+</option>
+<option  value="116">
+Wolf (Undertide)
+</option>
+<option  value="277">
+Wrought (Undertide)
+</option>
+</select>
+<select name="bodygene-22" data-breeds="22" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="150">
+Bar (Aether)
+</option>
+<option  value="234">
+Boa (Aether)
+</option>
+<option  value="151">
+Boulder (Aether)
+</option>
+<option  value="167">
+Candy (Aether)
+</option>
+<option  value="387">
+Caterpillar (Aether)
+</option>
+<option  value="319">
+Checkers (Aether)
+</option>
+<option  value="320">
+Chrysocolla (Aether)
+</option>
+<option  value="163">
+Cinder (Aether)
+</option>
+<option  value="169">
+Clown (Aether)
+</option>
+<option  value="610">
+Criculaworm (Aether)
+</option>
+<option  value="321">
+Crystal (Aether)
+</option>
+<option  value="148">
+Fade (Aether)
+</option>
+<option  value="322">
+Falcon (Aether)
+</option>
+<option  value="323">
+Fern (Aether)
+</option>
+<option  value="149">
+Flaunt (Aether)
+</option>
+<option  value="324">
+Giraffe (Aether)
+</option>
+<option  value="325">
+Ground (Aether)
+</option>
+<option  value="326">
+Harlequin (Aether)
+</option>
+<option  value="152">
+Jaguar (Aether)
+</option>
+<option  value="153">
+Jupiter (Aether)
+</option>
+<option  value="156">
+Laced (Aether)
+</option>
+<option  value="158">
+Lionfish (Aether)
+</option>
+<option  value="157">
+Metallic (Aether)
+</option>
+<option  value="155">
+Mosaic (Aether)
+</option>
+<option  value="288">
+Orb (Aether)
+</option>
+<option  value="154">
+Petals (Aether)
+</option>
+<option  value="159">
+Piebald (Aether)
+</option>
+<option  value="160">
+Python (Aether)
+</option>
+<option  value="327">
+Ribbon (Aether)
+</option>
+<option  value="328">
+Ripple (Aether)
+</option>
+<option  value="494">
+Sailfish (Aether)
+</option>
+<option  value="329">
+Savanna (Aether)
+</option>
+<option  value="161">
+Skink (Aether)
+</option>
+<option  value="336">
+Slime (Aether)
+</option>
+<option  value="402">
+Soil (Aether)
+</option>
+<option  value="519">
+Sphinxmoth (Aether)
+</option>
+<option  value="162">
+Spool (Aether)
+</option>
+<option  value="168">
+Starmap (Aether)
+</option>
+<option  value="165">
+Stitched (Aether)
+</option>
+<option  value="330">
+Tapir (Aether)
+</option>
+<option  value="164">
+Tide (Aether)
+</option>
+<option  value="331">
+Tiger (Aether)
+</option>
+<option  value="166">
+Twinkle (Aether)
+</option>
+<option  value="332">
+Varnish (Aether)
+</option>
+<option  value="333">
+Vipera (Aether)
+</option>
+<option  value="334">
+Wasp (Aether)
+</option>
+<option  value="335">
+Wrought (Aether)
+</option>
+</select>
+<select name="bodygene-23" data-breeds="23" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="194">
+Arapaima (Sandsurge)
+</option>
+<option  value="444">
+Bar (Sandsurge)
+</option>
+<option  value="189">
+Boa (Sandsurge)
+</option>
+<option  value="188">
+Boulder (Sandsurge)
+</option>
+<option  value="392">
+Caterpillar (Sandsurge)
+</option>
+<option  value="440">
+Checkers (Sandsurge)
+</option>
+<option  value="190">
+Cherub (Sandsurge)
+</option>
+<option  value="195">
+Chrysocolla (Sandsurge)
+</option>
+<option  value="217">
+Cinder (Sandsurge)
+</option>
+<option  value="196">
+Clown (Sandsurge)
+</option>
+<option  value="612">
+Criculaworm (Sandsurge)
+</option>
+<option  value="399">
+Crystal (Sandsurge)
+</option>
+<option  value="191">
+Fade (Sandsurge)
+</option>
+<option  value="448">
+Falcon (Sandsurge)
+</option>
+<option  value="394">
+Fern (Sandsurge)
+</option>
+<option  value="193">
+Flaunt (Sandsurge)
+</option>
+<option  value="186">
+Ground (Sandsurge)
+</option>
+<option  value="192">
+Harlequin (Sandsurge)
+</option>
+<option  value="198">
+Jaguar (Sandsurge)
+</option>
+<option  value="197">
+Jupiter (Sandsurge)
+</option>
+<option  value="199">
+Lionfish (Sandsurge)
+</option>
+<option  value="200">
+Mosaic (Sandsurge)
+</option>
+<option  value="284">
+Orb (Sandsurge)
+</option>
+<option  value="446">
+Petals (Sandsurge)
+</option>
+<option  value="449">
+Petrified (Sandsurge)
+</option>
+<option  value="201">
+Piebald (Sandsurge)
+</option>
+<option  value="202">
+Pinstripe (Sandsurge)
+</option>
+<option  value="203">
+Python (Sandsurge)
+</option>
+<option  value="445">
+Ragged (Sandsurge)
+</option>
+<option  value="206">
+Rattlesnake (Sandsurge)
+</option>
+<option  value="447">
+Ribbon (Sandsurge)
+</option>
+<option  value="212">
+Sailfish (Sandsurge)
+</option>
+<option  value="204">
+Savanna (Sandsurge)
+</option>
+<option  value="441">
+Skink (Sandsurge)
+</option>
+<option  value="208">
+Slime (Sandsurge)
+</option>
+<option  value="407">
+Soil (Sandsurge)
+</option>
+<option  value="443">
+Sphinxmoth (Sandsurge)
+</option>
+<option  value="209">
+Swirl (Sandsurge)
+</option>
+<option  value="210">
+Tapir (Sandsurge)
+</option>
+<option  value="211">
+Tiger (Sandsurge)
+</option>
+<option  value="442">
+Varnish (Sandsurge)
+</option>
+<option  value="397">
+Vipera (Sandsurge)
+</option>
+<option  value="207">
+Wasp (Sandsurge)
+</option>
+<option  value="187">
+Wrought (Sandsurge)
+</option>
+</select>
+<select name="bodygene-24" data-breeds="24" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="238">
+Bar (Auraboa)
+</option>
+<option  value="239">
+Boa (Auraboa)
+</option>
+<option  value="240">
+Boulder (Auraboa)
+</option>
+<option  value="241">
+Caterpillar (Auraboa)
+</option>
+<option  value="455">
+Checkers (Auraboa)
+</option>
+<option  value="504">
+Cherub (Auraboa)
+</option>
+<option  value="611">
+Criculaworm (Auraboa)
+</option>
+<option  value="242">
+Fade (Auraboa)
+</option>
+<option  value="243">
+Falcon (Auraboa)
+</option>
+<option  value="244">
+Fern (Auraboa)
+</option>
+<option  value="245">
+Flaunt (Auraboa)
+</option>
+<option  value="246">
+Giraffe (Auraboa)
+</option>
+<option  value="247">
+Harlequin (Auraboa)
+</option>
+<option  value="248">
+Jaguar (Auraboa)
+</option>
+<option  value="565">
+Jupiter (Auraboa)
+</option>
+<option  value="249">
+Laced (Auraboa)
+</option>
+<option  value="279">
+Love (Auraboa)
+</option>
+<option  value="250">
+Metallic (Auraboa)
+</option>
+<option  value="251">
+Mochlus (Auraboa)
+</option>
+<option  value="252">
+Mosaic (Auraboa)
+</option>
+<option  value="253">
+Orb (Auraboa)
+</option>
+<option  value="502">
+Petrified (Auraboa)
+</option>
+<option  value="254">
+Piebald (Auraboa)
+</option>
+<option  value="255">
+Python (Auraboa)
+</option>
+<option  value="506">
+Ragged (Auraboa)
+</option>
+<option  value="256">
+Rattlesnake (Auraboa)
+</option>
+<option  value="257">
+Ripple (Auraboa)
+</option>
+<option  value="495">
+Sailfish (Auraboa)
+</option>
+<option  value="503">
+Slime (Auraboa)
+</option>
+<option  value="403">
+Soil (Auraboa)
+</option>
+<option  value="520">
+Sphinxmoth (Auraboa)
+</option>
+<option  value="501">
+Spool (Auraboa)
+</option>
+<option  value="263">
+Starmap (Auraboa)
+</option>
+<option  value="258">
+Tapir (Auraboa)
+</option>
+<option  value="259">
+Tiger (Auraboa)
+</option>
+<option  value="261">
+Varnish (Auraboa)
+</option>
+<option  value="260">
+Vipera (Auraboa)
+</option>
+<option  value="262">
+Wicker (Auraboa)
+</option>
+</select>
+<select name="bodygene-25" data-breeds="25" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="545">
+Arapaima (Dusthide)
+</option>
+<option  value="306">
+Arc (Dusthide)
+</option>
+<option  value="292">
+Bar (Dusthide)
+</option>
+<option  value="389">
+Caterpillar (Dusthide)
+</option>
+<option  value="293">
+Checkers (Dusthide)
+</option>
+<option  value="340">
+Cherub (Dusthide)
+</option>
+<option  value="549">
+Chord (Dusthide)
+</option>
+<option  value="546">
+Chrysocolla (Dusthide)
+</option>
+<option  value="295">
+Cinder (Dusthide)
+</option>
+<option  value="551">
+Criculaworm (Dusthide)
+</option>
+<option  value="547">
+Crystal (Dusthide)
+</option>
+<option  value="317">
+Display (Dusthide)
+</option>
+<option  value="296">
+Fade (Dusthide)
+</option>
+<option  value="301">
+Falcon (Dusthide)
+</option>
+<option  value="548">
+Fern (Dusthide)
+</option>
+<option  value="297">
+Giraffe (Dusthide)
+</option>
+<option  value="299">
+Ground (Dusthide)
+</option>
+<option  value="298">
+Harlequin (Dusthide)
+</option>
+<option  value="550">
+Jaguar (Dusthide)
+</option>
+<option  value="300">
+Jupiter (Dusthide)
+</option>
+<option  value="302">
+Laced (Dusthide)
+</option>
+<option  value="552">
+Marble (Dusthide)
+</option>
+<option  value="553">
+Metallic (Dusthide)
+</option>
+<option  value="343">
+Mosaic (Dusthide)
+</option>
+<option  value="303">
+Orb (Dusthide)
+</option>
+<option  value="304">
+Petals (Dusthide)
+</option>
+<option  value="309">
+Petrified (Dusthide)
+</option>
+<option  value="554">
+Pharaoh (Dusthide)
+</option>
+<option  value="305">
+Piebald (Dusthide)
+</option>
+<option  value="308">
+Pinstripe (Dusthide)
+</option>
+<option  value="555">
+Poison (Dusthide)
+</option>
+<option  value="556">
+Python (Dusthide)
+</option>
+<option  value="507">
+Ragged (Dusthide)
+</option>
+<option  value="557">
+Rattlesnake (Dusthide)
+</option>
+<option  value="311">
+Ribbon (Dusthide)
+</option>
+<option  value="312">
+Ripple (Dusthide)
+</option>
+<option  value="313">
+Sailfish (Dusthide)
+</option>
+<option  value="314">
+Savanna (Dusthide)
+</option>
+<option  value="315">
+Skink (Dusthide)
+</option>
+<option  value="558">
+Slime (Dusthide)
+</option>
+<option  value="405">
+Soil (Dusthide)
+</option>
+<option  value="294">
+Speckle (Dusthide)
+</option>
+<option  value="522">
+Sphinxmoth (Dusthide)
+</option>
+<option  value="205">
+Strike (Dusthide)
+</option>
+<option  value="559">
+Swirl (Dusthide)
+</option>
+<option  value="560">
+Tapir (Dusthide)
+</option>
+<option  value="561">
+Tide (Dusthide)
+</option>
+<option  value="316">
+Varnish (Dusthide)
+</option>
+<option  value="562">
+Vipera (Dusthide)
+</option>
+<option  value="310">
+Wasp (Dusthide)
+</option>
+<option  value="307">
+Wrought (Dusthide)
+</option>
+</select>
+<select name="bodygene-26" data-breeds="26" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="345">
+Arapaima (Everlux)
+</option>
+<option  value="346">
+Bar (Everlux)
+</option>
+<option  value="615">
+Boa (Everlux)
+</option>
+<option  value="347">
+Caterpillar (Everlux)
+</option>
+<option  value="348">
+Cherub (Everlux)
+</option>
+<option  value="349">
+Chord (Everlux)
+</option>
+<option  value="350">
+Chrysocolla (Everlux)
+</option>
+<option  value="351">
+Criculaworm (Everlux)
+</option>
+<option  value="352">
+Crystal (Everlux)
+</option>
+<option  value="353">
+Fade (Everlux)
+</option>
+<option  value="618">
+Falcon (Everlux)
+</option>
+<option  value="354">
+Flaunt (Everlux)
+</option>
+<option  value="510">
+Jaguar (Everlux)
+</option>
+<option  value="355">
+Jupiter (Everlux)
+</option>
+<option  value="356">
+Laced (Everlux)
+</option>
+<option  value="357">
+Lionfish (Everlux)
+</option>
+<option  value="358">
+Marble (Everlux)
+</option>
+<option  value="617">
+Metallic (Everlux)
+</option>
+<option  value="359">
+Papillon (Everlux)
+</option>
+<option  value="360">
+Petals (Everlux)
+</option>
+<option  value="361">
+Petrified (Everlux)
+</option>
+<option  value="362">
+Pharaoh (Everlux)
+</option>
+<option  value="363">
+Piebald (Everlux)
+</option>
+<option  value="365">
+Pinstripe (Everlux)
+</option>
+<option  value="370">
+Poison (Everlux)
+</option>
+<option  value="364">
+Python (Everlux)
+</option>
+<option  value="509">
+Ragged (Everlux)
+</option>
+<option  value="616">
+Rattlesnake (Everlux)
+</option>
+<option  value="366">
+Ripple (Everlux)
+</option>
+<option  value="497">
+Sailfish (Everlux)
+</option>
+<option  value="367">
+Skink (Everlux)
+</option>
+<option  value="368">
+Slime (Everlux)
+</option>
+<option  value="410">
+Soil (Everlux)
+</option>
+<option  value="369">
+Sphinxmoth (Everlux)
+</option>
+<option  value="371">
+Starmap (Everlux)
+</option>
+<option  value="372">
+Strike (Everlux)
+</option>
+<option  value="377">
+Throne (Everlux)
+</option>
+<option  value="373">
+Tide (Everlux)
+</option>
+<option  value="374">
+Tiger (Everlux)
+</option>
+<option  value="375">
+Varnish (Everlux)
+</option>
+</select>
+<select name="bodygene-27" data-breeds="27" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="416">
+Arc (Cirrus)
+</option>
+<option  value="417">
+Bar (Cirrus)
+</option>
+<option  value="419">
+Cherub (Cirrus)
+</option>
+<option  value="420">
+Chord (Cirrus)
+</option>
+<option  value="421">
+Cinder (Cirrus)
+</option>
+<option  value="414">
+Criculaworm (Cirrus)
+</option>
+<option  value="422">
+Fade (Cirrus)
+</option>
+<option  value="418">
+Faire (Cirrus)
+</option>
+<option  value="423">
+Flaunt (Cirrus)
+</option>
+<option  value="427">
+Harlequin (Cirrus)
+</option>
+<option  value="426">
+Ink (Cirrus)
+</option>
+<option  value="424">
+Marble (Cirrus)
+</option>
+<option  value="429">
+Metallic (Cirrus)
+</option>
+<option  value="425">
+Orb (Cirrus)
+</option>
+<option  value="428">
+Piebald (Cirrus)
+</option>
+<option  value="430">
+Python (Cirrus)
+</option>
+<option  value="439">
+Rabicano (Cirrus)
+</option>
+<option  value="431">
+Ragged (Cirrus)
+</option>
+<option  value="432">
+Ripple (Cirrus)
+</option>
+<option  value="496">
+Sailfish (Cirrus)
+</option>
+<option  value="415">
+Savanna (Cirrus)
+</option>
+<option  value="437">
+Skink (Cirrus)
+</option>
+<option  value="438">
+Soil (Cirrus)
+</option>
+<option  value="436">
+Tiger (Cirrus)
+</option>
+<option  value="435">
+Varnish (Cirrus)
+</option>
+<option  value="434">
+Vipera (Cirrus)
+</option>
+<option  value="433">
+Wasp (Cirrus)
+</option>
+</select>
+<select name="bodygene-28" data-breeds="28" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="511">
+Arapaima (Vigil)
+</option>
+<option  value="512">
+Bar (Vigil)
+</option>
+<option  value="514">
+Caterpillar (Vigil)
+</option>
+<option  value="515">
+Checkers (Vigil)
+</option>
+<option  value="525">
+Cinder (Vigil)
+</option>
+<option  value="513">
+Clown (Vigil)
+</option>
+<option  value="526">
+Criculaworm (Vigil)
+</option>
+<option  value="527">
+Crosshatch (Vigil)
+</option>
+<option  value="528">
+Dimension (Vigil)
+</option>
+<option  value="529">
+Fade (Vigil)
+</option>
+<option  value="530">
+Jaguar (Vigil)
+</option>
+<option  value="531">
+Leopard (Vigil)
+</option>
+<option  value="532">
+Marble (Vigil)
+</option>
+<option  value="533">
+Metallic (Vigil)
+</option>
+<option  value="534">
+Patina (Vigil)
+</option>
+<option  value="535">
+Piebald (Vigil)
+</option>
+<option  value="536">
+Ribbon (Vigil)
+</option>
+<option  value="537">
+Ripple (Vigil)
+</option>
+<option  value="538">
+Sailfish (Vigil)
+</option>
+<option  value="539">
+Skink (Vigil)
+</option>
+<option  value="516">
+Strike (Vigil)
+</option>
+<option  value="540">
+Swirl (Vigil)
+</option>
+<option  value="541">
+Tapir (Vigil)
+</option>
+<option  value="544">
+Varnish (Vigil)
+</option>
+<option  value="542">
+Vipera (Vigil)
+</option>
+<option  value="543">
+Wrought (Vigil)
+</option>
+</select>
+<select name="bodygene-29" data-breeds="29" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="458">
+Arapaima (Thorntail)
+</option>
+<option  value="457">
+Arc (Thorntail)
+</option>
+<option  value="460">
+Bar (Thorntail)
+</option>
+<option  value="462">
+Boa (Thorntail)
+</option>
+<option  value="463">
+Caiman (Thorntail)
+</option>
+<option  value="464">
+Candycane (Thorntail)
+</option>
+<option  value="465">
+Cherub (Thorntail)
+</option>
+<option  value="466">
+Chord (Thorntail)
+</option>
+<option  value="467">
+Cinder (Thorntail)
+</option>
+<option  value="468">
+Criculaworm (Thorntail)
+</option>
+<option  value="459">
+Dimension (Thorntail)
+</option>
+<option  value="469">
+Fade (Thorntail)
+</option>
+<option  value="470">
+Fern (Thorntail)
+</option>
+<option  value="489">
+Glass (Thorntail)
+</option>
+<option  value="461">
+Glow (Thorntail)
+</option>
+<option  value="471">
+Ink (Thorntail)
+</option>
+<option  value="472">
+Jaguar (Thorntail)
+</option>
+<option  value="473">
+Marble (Thorntail)
+</option>
+<option  value="474">
+Orb (Thorntail)
+</option>
+<option  value="475">
+Petals (Thorntail)
+</option>
+<option  value="476">
+Pharaoh (Thorntail)
+</option>
+<option  value="477">
+Piebald (Thorntail)
+</option>
+<option  value="478">
+Python (Thorntail)
+</option>
+<option  value="490">
+Radio (Thorntail)
+</option>
+<option  value="479">
+Ragged (Thorntail)
+</option>
+<option  value="480">
+Rattlesnake (Thorntail)
+</option>
+<option  value="481">
+Ripple (Thorntail)
+</option>
+<option  value="482">
+Sailfish (Thorntail)
+</option>
+<option  value="483">
+Skink (Thorntail)
+</option>
+<option  value="484">
+Soil (Thorntail)
+</option>
+<option  value="491">
+Splatter (Thorntail)
+</option>
+<option  value="485">
+Tapir (Thorntail)
+</option>
+<option  value="486">
+Tide (Thorntail)
+</option>
+<option  value="487">
+Varnish (Thorntail)
+</option>
+<option  value="488">
+Vipera (Thorntail)
+</option>
+</select>
+<select name="bodygene-30" data-breeds="30" style="display:none">
+<option  value="0">
+Basic
+</option>
+<option  value="577">
+Arc (Chorus)
+</option>
+<option  value="567">
+Begonia (Chorus)
+</option>
+<option  value="572">
+Boa (Chorus)
+</option>
+<option  value="595">
+Boulder (Chorus)
+</option>
+<option  value="587">
+Candycane (Chorus)
+</option>
+<option  value="570">
+Caterpillar (Chorus)
+</option>
+<option  value="571">
+Checkers (Chorus)
+</option>
+<option  value="588">
+Cherub (Chorus)
+</option>
+<option  value="573">
+Chrysocolla (Chorus)
+</option>
+<option  value="574">
+Cinder (Chorus)
+</option>
+<option  value="568">
+Confetti (Chorus)
+</option>
+<option  value="578">
+Crosshatch (Chorus)
+</option>
+<option  value="590">
+Crystal (Chorus)
+</option>
+<option  value="576">
+Dimension (Chorus)
+</option>
+<option  value="589">
+Flaunt (Chorus)
+</option>
+<option  value="607">
+Flourish (Chorus)
+</option>
+<option  value="591">
+Ground (Chorus)
+</option>
+<option  value="592">
+Harlequin (Chorus)
+</option>
+<option  value="569">
+Kyathos (Chorus)
+</option>
+<option  value="597">
+Laced (Chorus)
+</option>
+<option  value="593">
+Marble (Chorus)
+</option>
+<option  value="608">
+Metallic (Chorus)
+</option>
+<option  value="586">
+Mosaic (Chorus)
+</option>
+<option  value="581">
+Orb (Chorus)
+</option>
+<option  value="594">
+Papillon (Chorus)
+</option>
+<option  value="596">
+Petals (Chorus)
+</option>
+<option  value="582">
+Petrified (Chorus)
+</option>
+<option  value="598">
+Piebald (Chorus)
+</option>
+<option  value="580">
+Ragged (Chorus)
+</option>
+<option  value="599">
+Rattlesnake (Chorus)
+</option>
+<option  value="583">
+Sailfish (Chorus)
+</option>
+<option  value="600">
+Skink (Chorus)
+</option>
+<option  value="601">
+Soil (Chorus)
+</option>
+<option  value="602">
+Sphinxmoth (Chorus)
+</option>
+<option  value="584">
+Spool (Chorus)
+</option>
+<option  value="575">
+Strike (Chorus)
+</option>
+<option  value="603">
+Swirl (Chorus)
+</option>
+<option  value="606">
+Tapir (Chorus)
+</option>
+<option  value="604">
+Tide (Chorus)
+</option>
+<option  value="605">
+Varnish (Chorus)
+</option>
+<option  value="585">
+Wasp (Chorus)
+</option>
+<option  value="579">
+Wrought (Chorus)
+</option>
+</select>
+
+<select name="bodygene" data-breeds="1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16">
+<option  value="0">
+Basic
+</option>
+<option  value="6">
+Bar
+</option>
+<option  value="232">
+Boa
+</option>
+<option  value="110">
+Boulder
+</option>
+<option  value="609">
+Caterpillar
+</option>
+<option  value="412">
+Checkers
+</option>
+<option  value="10">
+Cherub
+</option>
+<option  value="337">
+Chord
+</option>
+<option  value="237">
+Chrysocolla
+</option>
+<option  value="213">
+Cinder
+</option>
+<option  value="3">
+Clown
+</option>
+<option  value="614">
+Criculaworm
+</option>
+<option  value="7">
+Crystal
+</option>
+<option  value="42">
+Fade
+</option>
+<option  value="16">
+Falcon
+</option>
+<option  value="136">
+Fern
+</option>
+<option  value="82">
+Flaunt
+</option>
+<option  value="12">
+Giraffe
+</option>
+<option  value="88">
+Ground
+</option>
+<option  value="170">
+Harlequin
+</option>
+<option  value="1">
+Iridescent
+</option>
+<option  value="19">
+Jaguar
+</option>
+<option  value="14">
+Jupiter
+</option>
+<option  value="26">
+Laced
+</option>
+<option  value="40">
+Leopard
+</option>
+<option  value="25">
+Lionfish
+</option>
+<option  value="411">
+Love
+</option>
+<option  value="17">
+Metallic
+</option>
+<option  value="58">
+Mosaic
+</option>
+<option  value="283">
+Orb
+</option>
+<option  value="13">
+Petals
+</option>
+<option  value="318">
+Petrified
+</option>
+<option  value="87">
+Pharaoh
+</option>
+<option  value="9">
+Piebald
+</option>
+<option  value="22">
+Pinstripe
+</option>
+<option  value="11">
+Poison
+</option>
+<option  value="23">
+Python
+</option>
+<option  value="505">
+Ragged
+</option>
+<option  value="84">
+Ribbon
+</option>
+<option  value="5">
+Ripple
+</option>
+<option  value="492">
+Sailfish
+</option>
+<option  value="18">
+Savanna
+</option>
+<option  value="15">
+Skink
+</option>
+<option  value="41">
+Slime
+</option>
+<option  value="400">
+Soil
+</option>
+<option  value="4">
+Speckle
+</option>
+<option  value="517">
+Sphinxmoth
+</option>
+<option  value="24">
+Starmap
+</option>
+<option  value="59">
+Stitched
+</option>
+<option  value="57">
+Swirl
+</option>
+<option  value="21">
+Tapir
+</option>
+<option  value="114">
+Tide
+</option>
+<option  value="2">
+Tiger
+</option>
+<option  value="450">
+Varnish
+</option>
+<option  value="8">
+Vipera
+</option>
+<option  value="20">
+Wasp
+</option>
