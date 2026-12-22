@@ -99,6 +99,21 @@ def addGeneIDs(slot, geneList):
                 geneBreed = geneName = geneId = ""
 
 
+def hoistModern():
+    reorderedDict = {}
+
+    for slot, rarities in outputDict.items():
+        for rarity, genes in rarities.items():
+            for gene, breeds in genes.items():
+
+                if "modern" in breeds:
+                    reorderedDict = {"modern": breeds["modern"]}
+                    for breed in breeds:
+                        reorderedDict.update({breed: breeds[breed]})
+                    outputDict[slot][rarity][gene] = reorderedDict
+
+
+
 # trims whitespace, removes "selected" tag before further processing
 cleanUpInputFile("raw-data/prims-html.txt")
 cleanUpInputFile("raw-data/secs-html.txt")
@@ -114,6 +129,8 @@ with open("raw-data/terts-html.txt", "r") as file:
 addGeneIDs("primary", primsHtml)
 addGeneIDs("secondary", secsHtml)
 addGeneIDs("tertiary", tertsHtml)
+
+hoistModern()  # moves modern ID to top of each gene (when applicable)
 
 # ...oof so jank </3
 
