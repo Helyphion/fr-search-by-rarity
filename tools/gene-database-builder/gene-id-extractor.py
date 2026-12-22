@@ -70,17 +70,19 @@ def addGeneIDs(slot, geneList):
 
     for line in geneList:
         # this annoys me but I couldn't find a more concise way..
-        if line and all(x not in line for x in ("</", "<select", "Basic")):
+        if line and all(x not in line for x in ("</", "<select", "Basic", "<div")):
             
-            if line[0] == "<":
+            if "<option" in line:
                 # extracts just the ID from longer HTML string
                 geneId = int(line.split('"')[1])
-            else:
+            elif line.istitle():  # bit funny, but it should work to catch all the HTML tags etc (can't go by .isalpha() because of parentheses & spaces)
                 geneName = line.split("(")[0].strip().lower()
                 try:
                     geneBreed = line.split("(")[1][:-1].lower()  # :-1 for trimming off the ) at the end
                 except:
                     geneBreed = "modern"  # if there's no second part, just sets modern
+            else:
+                print(f"cannot parse this line of the {slot} genes file:\n{line}")
 
 
             if geneBreed and geneName and geneId:
